@@ -1,0 +1,2385 @@
+{
+    "Strength1": {
+        "type": "Suffix",
+        "affix": "of the Brute",
+        "2": "+(8-12) to Strength",
+        "statOrder": [
+            1182
+        ],
+        "level": 1,
+        "group": "Strength",
+        "weightKey": [
+            "ring",
+            "amulet",
+            "belt",
+            "str_armour",
+            "str_dex_armour",
+            "str_int_armour",
+            "str_dex_int_armour",
+            "sword",
+            "mace",
+            "sceptre",
+            "staff",
+            "axe",
+            "default"
+        ],
+        "weightVal": [
+            1000,
+            1000,
+            1000,
+            1000,
+            500,
+            500,
+            333,
+            500,
+            1000,
+            500,
+            500,
+            500,
+            0
+        ],
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "Strength2": {
+        "type": "Suffix",
+        "affix": "of the Wrestler",
+        "2": "+(13-17) to Strength",
+        "statOrder": [
+            1182
+        ],
+        "level": 11,
+        "group": "Strength",
+        "weightKey": [
+            "ring",
+            "amulet",
+            "belt",
+            "str_armour",
+            "str_dex_armour",
+            "str_int_armour",
+            "str_dex_int_armour",
+            "sword",
+            "mace",
+            "sceptre",
+            "staff",
+            "axe",
+            "default"
+        ],
+        "weightVal": [
+            1000,
+            1000,
+            1000,
+            1000,
+            500,
+            500,
+            333,
+            500,
+            1000,
+            500,
+            500,
+            500,
+            0
+        ],
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "Strength3": {
+        "type": "Suffix",
+        "affix": "of the Bear",
+        "2": "+(18-22) to Strength",
+        "statOrder": [
+            1182
+        ],
+        "level": 22,
+        "group": "Strength",
+        "weightKey": [
+            "ring",
+            "amulet",
+            "belt",
+            "str_armour",
+            "str_dex_armour",
+            "str_int_armour",
+            "str_dex_int_armour",
+            "sword",
+            "mace",
+            "sceptre",
+            "staff",
+            "axe",
+            "default"
+        ],
+        "weightVal": [
+            1000,
+            1000,
+            1000,
+            1000,
+            500,
+            500,
+            333,
+            500,
+            1000,
+            500,
+            500,
+            500,
+            0
+        ],
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "Strength4": {
+        "type": "Suffix",
+        "affix": "of the Lion",
+        "2": "+(23-27) to Strength",
+        "statOrder": [
+            1182
+        ],
+        "level": 33,
+        "group": "Strength",
+        "weightKey": [
+            "ring",
+            "amulet",
+            "belt",
+            "str_armour",
+            "str_dex_armour",
+            "str_int_armour",
+            "str_dex_int_armour",
+            "sword",
+            "mace",
+            "sceptre",
+            "staff",
+            "axe",
+            "default"
+        ],
+        "weightVal": [
+            1000,
+            1000,
+            1000,
+            1000,
+            500,
+            500,
+            333,
+            500,
+            1000,
+            500,
+            500,
+            500,
+            0
+        ],
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "Strength5": {
+        "type": "Suffix",
+        "affix": "of the Gorilla",
+        "2": "+(28-32) to Strength",
+        "statOrder": [
+            1182
+        ],
+        "level": 44,
+        "group": "Strength",
+        "weightKey": [
+            "ring",
+            "amulet",
+            "belt",
+            "str_armour",
+            "str_dex_armour",
+            "str_int_armour",
+            "str_dex_int_armour",
+            "sword",
+            "mace",
+            "sceptre",
+            "staff",
+            "axe",
+            "default"
+        ],
+        "weightVal": [
+            1000,
+            1000,
+            1000,
+            1000,
+            500,
+            500,
+            333,
+            500,
+            1000,
+            500,
+            500,
+            500,
+            0
+        ],
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "Strength6": {
+        "type": "Suffix",
+        "affix": "of the Goliath",
+        "2": "+(33-37) to Strength",
+        "statOrder": [
+            1182
+        ],
+        "level": 55,
+        "group": "Strength",
+        "weightKey": [
+            "ring",
+            "amulet",
+            "belt",
+            "str_armour",
+            "str_dex_armour",
+            "str_int_armour",
+            "str_dex_int_armour",
+            "sword",
+            "mace",
+            "sceptre",
+            "staff",
+            "axe",
+            "default"
+        ],
+        "weightVal": [
+            1000,
+            1000,
+            1000,
+            1000,
+            500,
+            500,
+            333,
+            500,
+            1000,
+            500,
+            500,
+            500,
+            0
+        ],
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "Strength7": {
+        "type": "Suffix",
+        "affix": "of the Leviathan",
+        "2": "+(38-42) to Strength",
+        "statOrder": [
+            1182
+        ],
+        "level": 66,
+        "group": "Strength",
+        "weightKey": [
+            "ring",
+            "amulet",
+            "belt",
+            "str_armour",
+            "str_dex_armour",
+            "str_int_armour",
+            "str_dex_int_armour",
+            "sword",
+            "mace",
+            "sceptre",
+            "staff",
+            "axe",
+            "default"
+        ],
+        "weightVal": [
+            1000,
+            1000,
+            1000,
+            1000,
+            500,
+            500,
+            333,
+            500,
+            1000,
+            500,
+            500,
+            500,
+            0
+        ],
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "Strength8": {
+        "type": "Suffix",
+        "affix": "of the Titan",
+        "2": "+(43-50) to Strength",
+        "statOrder": [
+            1182
+        ],
+        "level": 74,
+        "group": "Strength",
+        "weightKey": [
+            "ring",
+            "amulet",
+            "belt",
+            "str_armour",
+            "str_dex_armour",
+            "str_int_armour",
+            "str_dex_int_armour",
+            "sword",
+            "mace",
+            "sceptre",
+            "staff",
+            "axe",
+            "default"
+        ],
+        "weightVal": [
+            1000,
+            1000,
+            1000,
+            1000,
+            500,
+            500,
+            333,
+            500,
+            1000,
+            500,
+            500,
+            500,
+            0
+        ],
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "Strength9": {
+        "type": "Suffix",
+        "affix": "of the Gods",
+        "2": "+(51-55) to Strength",
+        "statOrder": [
+            1182
+        ],
+        "level": 82,
+        "group": "Strength",
+        "weightKey": [
+            "ring",
+            "amulet",
+            "belt",
+            "str_armour",
+            "str_dex_armour",
+            "str_int_armour",
+            "str_dex_int_armour",
+            "sword",
+            "mace",
+            "sceptre",
+            "staff",
+            "axe",
+            "default"
+        ],
+        "weightVal": [
+            1000,
+            1000,
+            1000,
+            1000,
+            500,
+            500,
+            333,
+            500,
+            1000,
+            500,
+            500,
+            500,
+            0
+        ],
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "Strength10": {
+        "type": "Suffix",
+        "affix": "of the Godslayer",
+        "2": "+(56-60) to Strength",
+        "statOrder": [
+            1182
+        ],
+        "level": 85,
+        "group": "Strength",
+        "weightKey": [
+            "belt",
+            "default"
+        ],
+        "weightVal": [
+            1000,
+            0
+        ],
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "StrengthEssence7_": {
+        "type": "Suffix",
+        "affix": "of the Essence",
+        "2": "+(51-58) to Strength",
+        "statOrder": [
+            1182
+        ],
+        "level": 82,
+        "group": "Strength",
+        "weightKey": [
+            "default"
+        ],
+        "weightVal": [
+            0
+        ],
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "FishingLineStrength": {
+        "type": "Prefix",
+        "affix": "Filigree",
+        "2": "(20-40)% increased Fishing Line Strength",
+        "statOrder": [
+            2849
+        ],
+        "level": 1,
+        "group": "FishingLineStrength",
+        "weightKey": [
+            "fishing_rod",
+            "default"
+        ],
+        "weightVal": [
+            1000,
+            0
+        ],
+        "modTags": {}
+    },
+    "V2IncreasedDexterityStrengthCorrupted": {
+        "type": "Corrupted",
+        "affix": "",
+        "2": "(4-6)% increased Strength",
+        "3": "(4-6)% increased Dexterity",
+        "statOrder": [
+            1189,
+            1190
+        ],
+        "level": 1,
+        "group": "IncreasedDexterityStrengthCorrupted",
+        "weightKey": [
+            "amulet",
+            "ring",
+            "belt",
+            "default"
+        ],
+        "weightVal": [
+            1000,
+            1000,
+            1000,
+            0
+        ],
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "V2IncreasedStrengthIntelligenceCorrupted_": {
+        "type": "Corrupted",
+        "affix": "",
+        "2": "(4-6)% increased Strength",
+        "3": "(4-6)% increased Intelligence",
+        "statOrder": [
+            1189,
+            1191
+        ],
+        "level": 1,
+        "group": "IncreasedStrengthIntelligenceCorrupted",
+        "weightKey": [
+            "amulet",
+            "ring",
+            "belt",
+            "default"
+        ],
+        "weightVal": [
+            1000,
+            1000,
+            1000,
+            0
+        ],
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "PercentageStrengthUber1_": {
+        "type": "Suffix",
+        "affix": "of the Elder",
+        "2": "(5-8)% increased Strength",
+        "statOrder": [
+            1189
+        ],
+        "level": 68,
+        "group": "PercentageStrength",
+        "weightKey": [
+            "body_armour_elder",
+            "default"
+        ],
+        "weightVal": [
+            800,
+            0
+        ],
+        "modTags": [
+            "influence_mod",
+            "attribute"
+        ]
+    },
+    "PercentageStrengthUber2__": {
+        "type": "Suffix",
+        "affix": "of the Elder",
+        "2": "(9-12)% increased Strength",
+        "statOrder": [
+            1189
+        ],
+        "level": 83,
+        "group": "PercentageStrength",
+        "weightKey": [
+            "body_armour_elder",
+            "default"
+        ],
+        "weightVal": [
+            800,
+            0
+        ],
+        "modTags": [
+            "influence_mod",
+            "attribute"
+        ]
+    },
+    "DamagePer15StrengthUber1": {
+        "type": "Prefix",
+        "affix": "The Elder's",
+        "2": "1% increased Damage per 15 Strength",
+        "statOrder": [
+            6063
+        ],
+        "level": 80,
+        "group": "DamagePer15Strength",
+        "weightKey": [
+            "amulet_elder",
+            "default"
+        ],
+        "weightVal": [
+            800,
+            0
+        ],
+        "modTags": [
+            "influence_mod",
+            "damage"
+        ]
+    },
+    "AddedFireDamagePerStrengthUber1": {
+        "type": "Prefix",
+        "affix": "The Shaper's",
+        "2": "Adds (1-2) to (3-4) Fire Damage to Attacks with this Weapon per 10 Strength",
+        "statOrder": [
+            4874
+        ],
+        "level": 68,
+        "group": "AddedFireDamagePerStrength",
+        "weightKey": [
+            "sword_shaper",
+            "axe_shaper",
+            "mace_shaper",
+            "sceptre_shaper",
+            "default"
+        ],
+        "weightVal": [
+            200,
+            200,
+            200,
+            200,
+            0
+        ],
+        "weightMultiplierKey": [
+            "attack_dagger",
+            "dagger",
+            "warstaff",
+            "staff",
+            "sceptre",
+            "wand_can_roll_caster_modifiers",
+            "default"
+        ],
+        "weightMultiplierVal": [
+            100,
+            50,
+            100,
+            50,
+            50,
+            50,
+            100
+        ],
+        "tags": [
+            "has_attack_mod"
+        ],
+        "modTags": [
+            "elemental_damage",
+            "influence_mod",
+            "damage",
+            "elemental",
+            "fire",
+            "attack"
+        ]
+    },
+    "AddedFireDamagePerStrengthTwoHandedUber1": {
+        "type": "Prefix",
+        "affix": "The Shaper's",
+        "2": "Adds (2-3) to (4-5) Fire Damage to Attacks with this Weapon per 10 Strength",
+        "statOrder": [
+            4874
+        ],
+        "level": 68,
+        "group": "AddedFireDamagePerStrength",
+        "weightKey": [
+            "2h_sword_shaper",
+            "2h_axe_shaper",
+            "2h_mace_shaper",
+            "staff_shaper",
+            "warstaff_shaper",
+            "default"
+        ],
+        "weightVal": [
+            200,
+            200,
+            200,
+            200,
+            200,
+            0
+        ],
+        "weightMultiplierKey": [
+            "attack_dagger",
+            "dagger",
+            "warstaff",
+            "staff",
+            "sceptre",
+            "wand_can_roll_caster_modifiers",
+            "default"
+        ],
+        "weightMultiplierVal": [
+            100,
+            50,
+            100,
+            50,
+            50,
+            50,
+            100
+        ],
+        "tags": [
+            "has_attack_mod"
+        ],
+        "modTags": [
+            "elemental_damage",
+            "influence_mod",
+            "damage",
+            "elemental",
+            "fire",
+            "attack"
+        ]
+    },
+    "SpellDamagePer16StrengthUber1": {
+        "type": "Prefix",
+        "affix": "The Elder's",
+        "2": "1% increased Spell Damage per 16 Strength",
+        "statOrder": [
+            10155
+        ],
+        "level": 68,
+        "group": "SpellDamagePer16Strength",
+        "weightKey": [
+            "sceptre_elder",
+            "default"
+        ],
+        "weightVal": [
+            400,
+            0
+        ],
+        "modTags": [
+            "caster_damage",
+            "influence_mod",
+            "damage",
+            "caster"
+        ]
+    },
+    "SpellDamagePer10StrengthUber1": {
+        "type": "Prefix",
+        "affix": "The Elder's",
+        "2": "1% increased Spell Damage per 10 Strength",
+        "statOrder": [
+            10152
+        ],
+        "level": 68,
+        "group": "SpellDamagePer10Strength",
+        "weightKey": [
+            "attack_staff",
+            "staff_elder",
+            "default"
+        ],
+        "weightVal": [
+            0,
+            400,
+            0
+        ],
+        "modTags": [
+            "caster_damage",
+            "influence_mod",
+            "damage",
+            "caster"
+        ]
+    },
+    "AreaOfEffectPer50StrengthUber1": {
+        "type": "Suffix",
+        "affix": "of the Elder",
+        "2": "3% increased Area of Effect per 50 Strength",
+        "statOrder": [
+            4736
+        ],
+        "level": 68,
+        "group": "AreaOfEffectPer50Strength",
+        "weightKey": [
+            "mace_elder",
+            "default"
+        ],
+        "weightVal": [
+            1000,
+            0
+        ],
+        "modTags": [
+            "influence_mod"
+        ]
+    },
+    "DelveStrengthGemLevel1": {
+        "type": "Suffix",
+        "affix": "of the Underground",
+        "2": "+1 to Level of Socketed Strength Gems",
+        "statOrder": [
+            163
+        ],
+        "level": 1,
+        "group": "DelveStrengthGemLevel",
+        "weightKey": [
+            "abyss_jewel",
+            "jewel",
+            "staff",
+            "sceptre",
+            "mace",
+            "axe",
+            "sword",
+            "bow",
+            "dagger",
+            "claw",
+            "wand",
+            "str_armour",
+            "int_armour",
+            "dex_armour",
+            "str_dex_armour",
+            "str_int_armour",
+            "dex_int_armour",
+            "str_dex_int_armour",
+            "unset_ring",
+            "default"
+        ],
+        "weightVal": [
+            0,
+            0,
+            1000,
+            1000,
+            1600,
+            1000,
+            1000,
+            750,
+            750,
+            750,
+            750,
+            1600,
+            750,
+            750,
+            1000,
+            1000,
+            750,
+            1000,
+            1000,
+            0
+        ],
+        "modTags": [
+            "attribute",
+            "gem"
+        ]
+    },
+    "SynthesisImplicitFireDamagePerStrength1": {
+        "type": "Synthesis",
+        "affix": "",
+        "2": "1% increased Fire Damage per 20 Strength",
+        "statOrder": [
+            6568
+        ],
+        "level": 55,
+        "group": "FireDamagePerStrength",
+        "weightKey": {},
+        "weightVal": {},
+        "modTags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire"
+        ]
+    },
+    "SynthesisImplicitStrength1": {
+        "type": "Synthesis",
+        "affix": "",
+        "2": "+(6-8) to Strength",
+        "statOrder": [
+            1182
+        ],
+        "level": 1,
+        "group": "StrengthImplicit",
+        "weightKey": {},
+        "weightVal": {},
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "SynthesisImplicitStrength2__": {
+        "type": "Synthesis",
+        "affix": "",
+        "2": "+(9-11) to Strength",
+        "statOrder": [
+            1182
+        ],
+        "level": 1,
+        "group": "StrengthImplicit",
+        "weightKey": {},
+        "weightVal": {},
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "SynthesisImplicitStrength3": {
+        "type": "Synthesis",
+        "affix": "",
+        "2": "+(12-14) to Strength",
+        "statOrder": [
+            1182
+        ],
+        "level": 1,
+        "group": "StrengthImplicit",
+        "weightKey": {},
+        "weightVal": {},
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "SynthesisImplicitStrength4": {
+        "type": "Synthesis",
+        "affix": "",
+        "2": "+(15-17) to Strength",
+        "statOrder": [
+            1182
+        ],
+        "level": 15,
+        "group": "StrengthImplicit",
+        "weightKey": {},
+        "weightVal": {},
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "SynthesisImplicitStrength5": {
+        "type": "Synthesis",
+        "affix": "",
+        "2": "+(18-20) to Strength",
+        "statOrder": [
+            1182
+        ],
+        "level": 24,
+        "group": "StrengthImplicit",
+        "weightKey": {},
+        "weightVal": {},
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "SynthesisImplicitStrengthJewel1__": {
+        "type": "Synthesis",
+        "affix": "",
+        "2": "+(2-3) to Strength",
+        "statOrder": [
+            1182
+        ],
+        "level": 1,
+        "group": "StrengthImplicit",
+        "weightKey": {},
+        "weightVal": {},
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "SynthesisImplicitStrengthJewel2": {
+        "type": "Synthesis",
+        "affix": "",
+        "2": "+(4-5) to Strength",
+        "statOrder": [
+            1182
+        ],
+        "level": 1,
+        "group": "StrengthImplicit",
+        "weightKey": {},
+        "weightVal": {},
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "SynthesisImplicitPercentStrength1_": {
+        "type": "Synthesis",
+        "affix": "",
+        "2": "4% increased Strength",
+        "statOrder": [
+            1189
+        ],
+        "level": 1,
+        "group": "PercentageStrength",
+        "weightKey": {},
+        "weightVal": {},
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "SynthesisImplicitPercentStrength2_": {
+        "type": "Synthesis",
+        "affix": "",
+        "2": "5% increased Strength",
+        "statOrder": [
+            1189
+        ],
+        "level": 16,
+        "group": "PercentageStrength",
+        "weightKey": {},
+        "weightVal": {},
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "SynthesisImplicitPercentStrength3_": {
+        "type": "Synthesis",
+        "affix": "",
+        "2": "6% increased Strength",
+        "statOrder": [
+            1189
+        ],
+        "level": 24,
+        "group": "PercentageStrength",
+        "weightKey": {},
+        "weightVal": {},
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "SynthesisImplicitPercentStrengthTrinket1": {
+        "type": "Synthesis",
+        "affix": "",
+        "2": "(7-9)% increased Strength",
+        "statOrder": [
+            1189
+        ],
+        "level": 1,
+        "group": "PercentageStrength",
+        "weightKey": {},
+        "weightVal": {},
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "SynthesisImplicitPercentStrengthTrinket2": {
+        "type": "Synthesis",
+        "affix": "",
+        "2": "(10-12)% increased Strength",
+        "statOrder": [
+            1189
+        ],
+        "level": 16,
+        "group": "PercentageStrength",
+        "weightKey": {},
+        "weightVal": {},
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "SynthesisImplicitPercentStrengthTrinket3": {
+        "type": "Synthesis",
+        "affix": "",
+        "2": "(13-15)% increased Strength",
+        "statOrder": [
+            1189
+        ],
+        "level": 24,
+        "group": "PercentageStrength",
+        "weightKey": {},
+        "weightVal": {},
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "SynthesisImplicitDamagePerStrength1_": {
+        "type": "Synthesis",
+        "affix": "",
+        "2": "1% increased Damage per 15 Strength",
+        "statOrder": [
+            6063
+        ],
+        "level": 60,
+        "group": "DamagePer15Strength",
+        "weightKey": {},
+        "weightVal": {},
+        "modTags": [
+            "damage"
+        ]
+    },
+    "SynthesisImplicitAddedFireDamagePerStrength1": {
+        "type": "Synthesis",
+        "affix": "",
+        "2": "Adds (1-2) to (3-4) Fire Damage to Attacks with this Weapon per 10 Strength",
+        "statOrder": [
+            4874
+        ],
+        "level": 55,
+        "group": "AddedFireDamagePerStrength",
+        "weightKey": {},
+        "weightVal": {},
+        "modTags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "attack"
+        ]
+    },
+    "SynthesisImplicitAddedFireDamagePerStrength2": {
+        "type": "Synthesis",
+        "affix": "",
+        "2": "Adds (2-3) to (4-5) Fire Damage to Attacks with this Weapon per 10 Strength",
+        "statOrder": [
+            4874
+        ],
+        "level": 55,
+        "group": "AddedFireDamagePerStrength",
+        "weightKey": {},
+        "weightVal": {},
+        "modTags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "attack"
+        ]
+    },
+    "SynthesisImplicitSpellDamagePerStrength1_": {
+        "type": "Synthesis",
+        "affix": "",
+        "2": "1% increased Spell Damage per 16 Strength",
+        "statOrder": [
+            10155
+        ],
+        "level": 55,
+        "group": "SpellDamagePer16Strength",
+        "weightKey": {},
+        "weightVal": {},
+        "modTags": [
+            "caster_damage",
+            "damage",
+            "caster"
+        ]
+    },
+    "SynthesisImplicitSpellDamagePerStrength2_": {
+        "type": "Synthesis",
+        "affix": "",
+        "2": "1% increased Spell Damage per 10 Strength",
+        "statOrder": [
+            10152
+        ],
+        "level": 55,
+        "group": "SpellDamagePer10Strength",
+        "weightKey": {},
+        "weightVal": {},
+        "modTags": [
+            "caster_damage",
+            "damage",
+            "caster"
+        ]
+    },
+    "SynthesisImplicitDamageTakenPer250Strength1": {
+        "type": "Synthesis",
+        "affix": "",
+        "2": "1% reduced Damage taken per 250 Strength",
+        "statOrder": [
+            6115
+        ],
+        "level": 60,
+        "group": "DamageTakenPer250Strength",
+        "weightKey": {},
+        "weightVal": {},
+        "modTags": {}
+    },
+    "SynthesisImplicitStrengthGemQuality1": {
+        "type": "Synthesis",
+        "affix": "",
+        "2": "+(2-3)% to Quality of Socketed Strength Gems",
+        "statOrder": [
+            225
+        ],
+        "level": 40,
+        "group": "SocketedStrengthGemQuality",
+        "weightKey": {},
+        "weightVal": {},
+        "modTags": [
+            "attribute",
+            "gem"
+        ]
+    },
+    "SynthesisImplicitStrengthGemQuality2__": {
+        "type": "Synthesis",
+        "affix": "",
+        "2": "+(4-6)% to Quality of Socketed Strength Gems",
+        "statOrder": [
+            225
+        ],
+        "level": 50,
+        "group": "SocketedStrengthGemQuality",
+        "weightKey": {},
+        "weightVal": {},
+        "modTags": [
+            "attribute",
+            "gem"
+        ]
+    },
+    "SynthesisImplicitStrengthGemLevel1": {
+        "type": "Synthesis",
+        "affix": "",
+        "2": "+1 to Level of Socketed Strength Gems",
+        "statOrder": [
+            163
+        ],
+        "level": 65,
+        "group": "LocalIncreaseSocketedStrengthGemLevel",
+        "weightKey": {},
+        "weightVal": {},
+        "modTags": [
+            "attribute",
+            "gem"
+        ]
+    },
+    "PercentageStrengthInfluence1": {
+        "type": "Suffix",
+        "affix": "of the Hunt",
+        "2": "(6-8)% increased Strength",
+        "statOrder": [
+            1189
+        ],
+        "level": 68,
+        "group": "PercentageStrength",
+        "weightKey": [
+            "boots_basilisk",
+            "default"
+        ],
+        "weightVal": [
+            500,
+            0
+        ],
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "PercentageStrengthInfluence2_": {
+        "type": "Suffix",
+        "affix": "of the Hunt",
+        "2": "(9-10)% increased Strength",
+        "statOrder": [
+            1189
+        ],
+        "level": 75,
+        "group": "PercentageStrength",
+        "weightKey": [
+            "boots_basilisk",
+            "default"
+        ],
+        "weightVal": [
+            500,
+            0
+        ],
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "GainAccuracyEqualToStrengthInfluence1": {
+        "type": "Suffix",
+        "affix": "of the Conquest",
+        "2": "Gain Accuracy Rating equal to your Strength",
+        "statOrder": [
+            6717
+        ],
+        "level": 75,
+        "group": "GainAccuracyEqualToStrength",
+        "weightKey": [
+            "helmet_adjudicator",
+            "default"
+        ],
+        "weightVal": [
+            500,
+            0
+        ],
+        "modTags": [
+            "influence_mod",
+            "attack"
+        ]
+    },
+    "PercentageStrengthBodyInfluence1": {
+        "type": "Suffix",
+        "affix": "of the Conquest",
+        "2": "(5-8)% increased Strength",
+        "statOrder": [
+            1189
+        ],
+        "level": 68,
+        "group": "PercentageStrength",
+        "weightKey": [
+            "body_armour_adjudicator",
+            "amulet_adjudicator",
+            "default"
+        ],
+        "weightVal": [
+            500,
+            500,
+            0
+        ],
+        "modTags": [
+            "influence_mod",
+            "attribute"
+        ]
+    },
+    "PercentageStrengthBodyInfluence2_": {
+        "type": "Suffix",
+        "affix": "of the Conquest",
+        "2": "(9-12)% increased Strength",
+        "statOrder": [
+            1189
+        ],
+        "level": 75,
+        "group": "PercentageStrength",
+        "weightKey": [
+            "body_armour_adjudicator",
+            "amulet_adjudicator",
+            "default"
+        ],
+        "weightVal": [
+            500,
+            500,
+            0
+        ],
+        "modTags": [
+            "influence_mod",
+            "attribute"
+        ]
+    },
+    "DamagePer15StrengthInfluence1": {
+        "type": "Prefix",
+        "affix": "Warlord's",
+        "2": "1% increased Damage per 15 Strength",
+        "statOrder": [
+            6063
+        ],
+        "level": 80,
+        "group": "DamagePer15Strength",
+        "weightKey": [
+            "amulet_adjudicator",
+            "default"
+        ],
+        "weightVal": [
+            500,
+            0
+        ],
+        "modTags": [
+            "influence_mod",
+            "damage"
+        ]
+    },
+    "GlobalStrengthGemLevelInfluence1": {
+        "type": "Prefix",
+        "affix": "Hunter's",
+        "2": "+1 to Level of all Strength Skill Gems",
+        "statOrder": [
+            10256
+        ],
+        "level": 82,
+        "group": "GlobalStrengthGemLevel",
+        "weightKey": [
+            "amulet_basilisk",
+            "default"
+        ],
+        "weightVal": [
+            0,
+            0
+        ],
+        "modTags": [
+            "attribute",
+            "gem"
+        ]
+    },
+    "AddedFireDamagePerStrengthInfluence1": {
+        "type": "Prefix",
+        "affix": "Hunter's",
+        "2": "Adds (1-2) to (3-4) Fire Damage to Attacks with this Weapon per 10 Strength",
+        "statOrder": [
+            4874
+        ],
+        "level": 68,
+        "group": "AddedFireDamagePerStrength",
+        "weightKey": [
+            "sword_basilisk",
+            "axe_basilisk",
+            "mace_basilisk",
+            "sceptre_basilisk",
+            "default"
+        ],
+        "weightVal": [
+            200,
+            200,
+            200,
+            200,
+            0
+        ],
+        "weightMultiplierKey": [
+            "attack_dagger",
+            "dagger",
+            "warstaff",
+            "staff",
+            "sceptre",
+            "wand_can_roll_caster_modifiers",
+            "default"
+        ],
+        "weightMultiplierVal": [
+            100,
+            50,
+            100,
+            50,
+            50,
+            50,
+            100
+        ],
+        "tags": [
+            "has_attack_mod"
+        ],
+        "modTags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "attack"
+        ]
+    },
+    "AddedFireDamagePerStrengthTwoHandInfluence1": {
+        "type": "Prefix",
+        "affix": "Hunter's",
+        "2": "Adds (2-3) to (4-5) Fire Damage to Attacks with this Weapon per 10 Strength",
+        "statOrder": [
+            4874
+        ],
+        "level": 68,
+        "group": "AddedFireDamagePerStrength",
+        "weightKey": [
+            "2h_sword_basilisk",
+            "2h_axe_basilisk",
+            "2h_mace_basilisk",
+            "staff_basilisk",
+            "warstaff_basilisk",
+            "default"
+        ],
+        "weightVal": [
+            200,
+            200,
+            200,
+            200,
+            200,
+            0
+        ],
+        "weightMultiplierKey": [
+            "attack_dagger",
+            "dagger",
+            "warstaff",
+            "staff",
+            "sceptre",
+            "wand_can_roll_caster_modifiers",
+            "default"
+        ],
+        "weightMultiplierVal": [
+            100,
+            50,
+            100,
+            50,
+            50,
+            50,
+            100
+        ],
+        "tags": [
+            "has_attack_mod"
+        ],
+        "modTags": [
+            "elemental_damage",
+            "damage",
+            "elemental",
+            "fire",
+            "attack"
+        ]
+    },
+    "SpellDamagePer16StrengthInfluence1": {
+        "type": "Prefix",
+        "affix": "Hunter's",
+        "2": "1% increased Spell Damage per 16 Strength",
+        "statOrder": [
+            10155
+        ],
+        "level": 68,
+        "group": "SpellDamagePer16Strength",
+        "weightKey": [
+            "sceptre_basilisk",
+            "default"
+        ],
+        "weightVal": [
+            200,
+            0
+        ],
+        "modTags": [
+            "caster_damage",
+            "damage",
+            "caster"
+        ]
+    },
+    "SpellDamagePer10StrengthInfluence1_": {
+        "type": "Prefix",
+        "affix": "Hunter's",
+        "2": "1% increased Spell Damage per 10 Strength",
+        "statOrder": [
+            10152
+        ],
+        "level": 68,
+        "group": "SpellDamagePer10Strength",
+        "weightKey": [
+            "staff_basilisk",
+            "default"
+        ],
+        "weightVal": [
+            200,
+            0
+        ],
+        "modTags": [
+            "caster_damage",
+            "damage",
+            "caster"
+        ]
+    },
+    "PercentageStrengthUberMaven__": {
+        "type": "Suffix",
+        "affix": "of the Elevated Elder",
+        "2": "+1 to Level of Socketed Strength Gems",
+        "3": "(9-12)% increased Strength",
+        "statOrder": [
+            163,
+            1189
+        ],
+        "level": 93,
+        "group": "PercentageStrengthMaven",
+        "weightKey": [
+            "body_armour_elder",
+            "default"
+        ],
+        "weightVal": [
+            0,
+            0
+        ],
+        "modTags": [
+            "influence_mod",
+            "attribute",
+            "gem"
+        ]
+    },
+    "PercentageStrengthBodyInfluenceMaven_": {
+        "type": "Suffix",
+        "affix": "of the Elevated Conquest",
+        "2": "+1 to Level of Socketed Strength Gems",
+        "3": "(9-12)% increased Strength",
+        "statOrder": [
+            163,
+            1189
+        ],
+        "level": 85,
+        "group": "PercentageStrengthMaven",
+        "weightKey": [
+            "body_armour_adjudicator",
+            "amulet_adjudicator",
+            "default"
+        ],
+        "weightVal": [
+            0,
+            0,
+            0
+        ],
+        "modTags": [
+            "influence_mod",
+            "attribute",
+            "gem"
+        ]
+    },
+    "GainAccuracyEqualToStrengthInfluenceMaven": {
+        "type": "Suffix",
+        "affix": "of the Elevated Conquest",
+        "2": "1% increased Critical Strike Chance per 10 Strength",
+        "3": "Gain Accuracy Rating equal to your Strength",
+        "statOrder": [
+            5935,
+            6717
+        ],
+        "level": 85,
+        "group": "GainAccuracyEqualToStrengthMaven",
+        "weightKey": [
+            "helmet_adjudicator",
+            "default"
+        ],
+        "weightVal": [
+            0,
+            0
+        ],
+        "modTags": [
+            "influence_mod",
+            "attack",
+            "critical"
+        ]
+    },
+    "PercentageStrengthInfluenceMaven_": {
+        "type": "Suffix",
+        "affix": "of the Elevated Hunt",
+        "2": "(11-12)% increased Strength",
+        "statOrder": [
+            1189
+        ],
+        "level": 85,
+        "group": "PercentageStrength",
+        "weightKey": [
+            "boots_basilisk",
+            "default"
+        ],
+        "weightVal": [
+            0,
+            0
+        ],
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "HellscapeUpsideAdditionalStrength1": {
+        "type": "ScourgeUpside",
+        "affix": "",
+        "2": "+(20-23) to Strength",
+        "statOrder": [
+            1182
+        ],
+        "level": 1,
+        "group": "StrengthImplicit",
+        "weightKey": [
+            "ring",
+            "amulet",
+            "belt",
+            "str_armour",
+            "str_dex_armour",
+            "str_int_armour",
+            "str_dex_int_armour",
+            "sword",
+            "mace",
+            "sceptre",
+            "staff",
+            "axe",
+            "default"
+        ],
+        "weightVal": [
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            0
+        ],
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "HellscapeUpsideAdditionalStrength2": {
+        "type": "ScourgeUpside",
+        "affix": "",
+        "2": "+(24-27) to Strength",
+        "statOrder": [
+            1182
+        ],
+        "level": 45,
+        "group": "StrengthImplicit",
+        "weightKey": [
+            "ring",
+            "amulet",
+            "belt",
+            "str_armour",
+            "str_dex_armour",
+            "str_int_armour",
+            "str_dex_int_armour",
+            "sword",
+            "mace",
+            "sceptre",
+            "staff",
+            "axe",
+            "default"
+        ],
+        "weightVal": [
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            0
+        ],
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "HellscapeUpsideAdditionalStrength3": {
+        "type": "ScourgeUpside",
+        "affix": "",
+        "2": "+(28-31) to Strength",
+        "statOrder": [
+            1182
+        ],
+        "level": 68,
+        "group": "StrengthImplicit",
+        "weightKey": [
+            "ring",
+            "amulet",
+            "belt",
+            "str_armour",
+            "str_dex_armour",
+            "str_int_armour",
+            "str_dex_int_armour",
+            "sword",
+            "mace",
+            "sceptre",
+            "staff",
+            "axe",
+            "default"
+        ],
+        "weightVal": [
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            0
+        ],
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "HellscapeUpsideAdditionalStrength4": {
+        "type": "ScourgeUpside",
+        "affix": "",
+        "2": "+(32-35) to Strength",
+        "statOrder": [
+            1182
+        ],
+        "level": 68,
+        "group": "StrengthImplicit",
+        "weightKey": [
+            "ring",
+            "amulet",
+            "belt",
+            "str_armour",
+            "str_dex_armour",
+            "str_int_armour",
+            "str_dex_int_armour",
+            "sword",
+            "mace",
+            "sceptre",
+            "staff",
+            "axe",
+            "default"
+        ],
+        "weightVal": [
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            500,
+            0
+        ],
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "HellscapeUpsideStrengthPercent3": {
+        "type": "ScourgeUpside",
+        "affix": "",
+        "2": "(4-5)% increased Strength",
+        "statOrder": [
+            1189
+        ],
+        "level": 68,
+        "group": "PercentageStrength",
+        "weightKey": [
+            "amulet",
+            "default"
+        ],
+        "weightVal": [
+            200,
+            0
+        ],
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "HellscapeUpsideStrengthPercent4_": {
+        "type": "ScourgeUpside",
+        "affix": "",
+        "2": "(6-7)% increased Strength",
+        "statOrder": [
+            1189
+        ],
+        "level": 68,
+        "group": "PercentageStrength",
+        "weightKey": [
+            "amulet",
+            "default"
+        ],
+        "weightVal": [
+            200,
+            0
+        ],
+        "modTags": [
+            "attribute"
+        ]
+    },
+    "HellscapeUpsideSocketedStrengthGems___": {
+        "type": "ScourgeUpside",
+        "affix": "",
+        "2": "+1 to Level of Socketed Strength Gems",
+        "statOrder": [
+            163
+        ],
+        "level": 1,
+        "group": "LocalIncreaseSocketedStrengthGemLevel",
+        "weightKey": [
+            "helmet",
+            "default"
+        ],
+        "weightVal": [
+            200,
+            0
+        ],
+        "modTags": [
+            "attribute",
+            "gem"
+        ]
+    },
+    "HellscapeUpsideStrengthAppliesToFishingReelSpeed_": {
+        "type": "ScourgeUpside",
+        "affix": "",
+        "2": "Strength's Damage bonus also applies to Reeling Speed at 20% of its value",
+        "statOrder": [
+            10254
+        ],
+        "level": 1,
+        "group": "StrengthAppliesToFishingReelSpeed",
+        "weightKey": [
+            "fishing_rod",
+            "default"
+        ],
+        "weightVal": [
+            1000,
+            0
+        ],
+        "modTags": {}
+    },
+    "HellscapeDownsideStrengthRequirement0_": {
+        "type": "ScourgeDownside",
+        "affix": "",
+        "2": "+(21-30) Strength Requirement",
+        "statOrder": [
+            1090
+        ],
+        "level": 1,
+        "group": "HellscapeDownsideStrengthRequirement",
+        "weightKey": [
+            "str_armour",
+            "str_dex_armour",
+            "str_int_armour",
+            "str_dex_int_armour",
+            "sword",
+            "mace",
+            "sceptre",
+            "staff",
+            "axe",
+            "default"
+        ],
+        "weightVal": [
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            0
+        ],
+        "modTags": {}
+    },
+    "HellscapeDownsideStrengthRequirement1": {
+        "type": "ScourgeDownside",
+        "affix": "",
+        "2": "+(36-50) Strength Requirement",
+        "statOrder": [
+            1090
+        ],
+        "level": 1,
+        "group": "HellscapeDownsideStrengthRequirement",
+        "weightKey": [
+            "str_armour",
+            "str_dex_armour",
+            "str_int_armour",
+            "str_dex_int_armour",
+            "sword",
+            "mace",
+            "sceptre",
+            "staff",
+            "axe",
+            "default"
+        ],
+        "weightVal": [
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            0
+        ],
+        "modTags": {}
+    },
+    "HellscapeDownsideStrengthRequirement2": {
+        "type": "ScourgeDownside",
+        "affix": "",
+        "2": "+(75-125) Strength Requirement",
+        "statOrder": [
+            1090
+        ],
+        "level": 45,
+        "group": "HellscapeDownsideStrengthRequirement",
+        "weightKey": [
+            "str_armour",
+            "str_dex_armour",
+            "str_int_armour",
+            "str_dex_int_armour",
+            "sword",
+            "mace",
+            "sceptre",
+            "staff",
+            "axe",
+            "default"
+        ],
+        "weightVal": [
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            0
+        ],
+        "modTags": {}
+    },
+    "HellscapeDownsideStrengthRequirement3": {
+        "type": "ScourgeDownside",
+        "affix": "",
+        "2": "+(150-200) Strength Requirement",
+        "statOrder": [
+            1090
+        ],
+        "level": 68,
+        "group": "HellscapeDownsideStrengthRequirement",
+        "weightKey": [
+            "str_armour",
+            "str_dex_armour",
+            "str_int_armour",
+            "str_dex_int_armour",
+            "sword",
+            "mace",
+            "sceptre",
+            "staff",
+            "axe",
+            "default"
+        ],
+        "weightVal": [
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            1000,
+            0
+        ],
+        "modTags": {}
+    },
+    "HellscapeDownsideFishingLineStrength": {
+        "type": "ScourgeDownside",
+        "affix": "",
+        "2": "(30-40)% reduced Fishing Line Strength",
+        "statOrder": [
+            2849
+        ],
+        "level": 1,
+        "group": "FishingLineStrength",
+        "weightKey": [
+            "fishing_rod",
+            "default"
+        ],
+        "weightVal": [
+            1000,
+            0
+        ],
+        "modTags": {}
+    },
+    "DamageTakenPerStrengthEldritchImplicit1": {
+        "type": "Eater",
+        "affix": "",
+        "2": "1% less Damage Taken per 230 Strength",
+        "statOrder": [
+            5251
+        ],
+        "level": 75,
+        "group": "BodyDamageTakenPerStrength",
+        "weightKey": [
+            "no_tier_6_eldritch_implicit",
+            "body_armour",
+            "default"
+        ],
+        "weightVal": [
+            0,
+            500,
+            0
+        ],
+        "modTags": {}
+    },
+    "DamageTakenPerStrengthEldritchImplicit2": {
+        "type": "Eater",
+        "affix": "",
+        "2": "1% less Damage Taken per 220 Strength",
+        "statOrder": [
+            5251
+        ],
+        "level": 75,
+        "group": "BodyDamageTakenPerStrength",
+        "weightKey": [
+            "no_tier_5_eldritch_implicit",
+            "body_armour",
+            "default"
+        ],
+        "weightVal": [
+            0,
+            500,
+            0
+        ],
+        "modTags": {}
+    },
+    "DamageTakenPerStrengthEldritchImplicit3": {
+        "type": "Eater",
+        "affix": "",
+        "2": "1% less Damage Taken per 210 Strength",
+        "statOrder": [
+            5251
+        ],
+        "level": 75,
+        "group": "BodyDamageTakenPerStrength",
+        "weightKey": [
+            "no_tier_4_eldritch_implicit",
+            "body_armour",
+            "default"
+        ],
+        "weightVal": [
+            0,
+            500,
+            0
+        ],
+        "modTags": {}
+    },
+    "DamageTakenPerStrengthEldritchImplicit4": {
+        "type": "Eater",
+        "affix": "",
+        "2": "1% less Damage Taken per 200 Strength",
+        "statOrder": [
+            5251
+        ],
+        "level": 75,
+        "group": "BodyDamageTakenPerStrength",
+        "weightKey": [
+            "no_tier_3_eldritch_implicit",
+            "body_armour",
+            "default"
+        ],
+        "weightVal": [
+            0,
+            500,
+            0
+        ],
+        "modTags": {}
+    },
+    "DamageTakenPerStrengthEldritchImplicit5": {
+        "type": "Eater",
+        "affix": "",
+        "2": "1% less Damage Taken per 190 Strength",
+        "statOrder": [
+            5251
+        ],
+        "level": 75,
+        "group": "BodyDamageTakenPerStrength",
+        "weightKey": [
+            "no_tier_2_eldritch_implicit",
+            "body_armour",
+            "default"
+        ],
+        "weightVal": [
+            0,
+            500,
+            0
+        ],
+        "modTags": {}
+    },
+    "DamageTakenPerStrengthEldritchImplicit6": {
+        "type": "Eater",
+        "affix": "",
+        "2": "1% less Damage Taken per 180 Strength",
+        "statOrder": [
+            5251
+        ],
+        "level": 75,
+        "group": "BodyDamageTakenPerStrength",
+        "weightKey": [
+            "no_tier_1_eldritch_implicit",
+            "body_armour",
+            "default"
+        ],
+        "weightVal": [
+            0,
+            500,
+            0
+        ],
+        "modTags": {}
+    },
+    "DamageTakenPerStrengthEldritchImplicitUniquePresence1": {
+        "type": "Eater",
+        "affix": "",
+        "2": "While a Unique Enemy is in your Presence, 1% less Damage Taken per 210 Strength",
+        "statOrder": [
+            5251
+        ],
+        "level": 75,
+        "group": "BodyDamageTakenPerStrengthUniquePresence",
+        "weightKey": [
+            "no_tier_6_eldritch_implicit",
+            "body_armour",
+            "default"
+        ],
+        "weightVal": [
+            0,
+            0,
+            0
+        ],
+        "modTags": {}
+    },
+    "DamageTakenPerStrengthEldritchImplicitUniquePresence2": {
+        "type": "Eater",
+        "affix": "",
+        "2": "While a Unique Enemy is in your Presence, 1% less Damage Taken per 200 Strength",
+        "statOrder": [
+            5251
+        ],
+        "level": 75,
+        "group": "BodyDamageTakenPerStrengthUniquePresence",
+        "weightKey": [
+            "no_tier_5_eldritch_implicit",
+            "body_armour",
+            "default"
+        ],
+        "weightVal": [
+            0,
+            250,
+            0
+        ],
+        "modTags": {}
+    },
+    "DamageTakenPerStrengthEldritchImplicitUniquePresence3": {
+        "type": "Eater",
+        "affix": "",
+        "2": "While a Unique Enemy is in your Presence, 1% less Damage Taken per 190 Strength",
+        "statOrder": [
+            5251
+        ],
+        "level": 75,
+        "group": "BodyDamageTakenPerStrengthUniquePresence",
+        "weightKey": [
+            "no_tier_4_eldritch_implicit",
+            "body_armour",
+            "default"
+        ],
+        "weightVal": [
+            0,
+            250,
+            0
+        ],
+        "modTags": {}
+    },
+    "DamageTakenPerStrengthEldritchImplicitUniquePresence4": {
+        "type": "Eater",
+        "affix": "",
+        "2": "While a Unique Enemy is in your Presence, 1% less Damage Taken per 180 Strength",
+        "statOrder": [
+            5251
+        ],
+        "level": 75,
+        "group": "BodyDamageTakenPerStrengthUniquePresence",
+        "weightKey": [
+            "no_tier_3_eldritch_implicit",
+            "body_armour",
+            "default"
+        ],
+        "weightVal": [
+            0,
+            250,
+            0
+        ],
+        "modTags": {}
+    },
+    "DamageTakenPerStrengthEldritchImplicitUniquePresence5": {
+        "type": "Eater",
+        "affix": "",
+        "2": "While a Unique Enemy is in your Presence, 1% less Damage Taken per 170 Strength",
+        "statOrder": [
+            5251
+        ],
+        "level": 75,
+        "group": "BodyDamageTakenPerStrengthUniquePresence",
+        "weightKey": [
+            "no_tier_2_eldritch_implicit",
+            "body_armour",
+            "default"
+        ],
+        "weightVal": [
+            0,
+            250,
+            0
+        ],
+        "modTags": {}
+    },
+    "DamageTakenPerStrengthEldritchImplicitUniquePresence6": {
+        "type": "Eater",
+        "affix": "",
+        "2": "While a Unique Enemy is in your Presence, 1% less Damage Taken per 160 Strength",
+        "statOrder": [
+            5251
+        ],
+        "level": 75,
+        "group": "BodyDamageTakenPerStrengthUniquePresence",
+        "weightKey": [
+            "no_tier_1_eldritch_implicit",
+            "body_armour",
+            "default"
+        ],
+        "weightVal": [
+            0,
+            250,
+            0
+        ],
+        "modTags": {}
+    },
+    "DamageTakenPerStrengthEldritchImplicitPinnaclePresence1": {
+        "type": "Eater",
+        "affix": "",
+        "2": "While a Pinnacle Atlas Boss is in your Presence, 1% less Damage Taken per 190 Strength",
+        "statOrder": [
+            5251
+        ],
+        "level": 75,
+        "group": "BodyDamageTakenPerStrengthPinnaclePresence",
+        "weightKey": [
+            "no_tier_6_eldritch_implicit",
+            "body_armour",
+            "default"
+        ],
+        "weightVal": [
+            0,
+            0,
+            0
+        ],
+        "modTags": {}
+    },
+    "DamageTakenPerStrengthEldritchImplicitPinnaclePresence2": {
+        "type": "Eater",
+        "affix": "",
+        "2": "While a Pinnacle Atlas Boss is in your Presence, 1% less Damage Taken per 180 Strength",
+        "statOrder": [
+            5251
+        ],
+        "level": 75,
+        "group": "BodyDamageTakenPerStrengthPinnaclePresence",
+        "weightKey": [
+            "no_tier_5_eldritch_implicit",
+            "body_armour",
+            "default"
+        ],
+        "weightVal": [
+            0,
+            0,
+            0
+        ],
+        "modTags": {}
+    },
+    "DamageTakenPerStrengthEldritchImplicitPinnaclePresence3": {
+        "type": "Eater",
+        "affix": "",
+        "2": "While a Pinnacle Atlas Boss is in your Presence, 1% less Damage Taken per 170 Strength",
+        "statOrder": [
+            5251
+        ],
+        "level": 75,
+        "group": "BodyDamageTakenPerStrengthPinnaclePresence",
+        "weightKey": [
+            "no_tier_4_eldritch_implicit",
+            "body_armour",
+            "default"
+        ],
+        "weightVal": [
+            0,
+            100,
+            0
+        ],
+        "modTags": {}
+    },
+    "DamageTakenPerStrengthEldritchImplicitPinnaclePresence4": {
+        "type": "Eater",
+        "affix": "",
+        "2": "While a Pinnacle Atlas Boss is in your Presence, 1% less Damage Taken per 160 Strength",
+        "statOrder": [
+            5251
+        ],
+        "level": 75,
+        "group": "BodyDamageTakenPerStrengthPinnaclePresence",
+        "weightKey": [
+            "no_tier_3_eldritch_implicit",
+            "body_armour",
+            "default"
+        ],
+        "weightVal": [
+            0,
+            100,
+            0
+        ],
+        "modTags": {}
+    },
+    "DamageTakenPerStrengthEldritchImplicitPinnaclePresence5": {
+        "type": "Eater",
+        "affix": "",
+        "2": "While a Pinnacle Atlas Boss is in your Presence, 1% less Damage Taken per 150 Strength",
+        "statOrder": [
+            5251
+        ],
+        "level": 75,
+        "group": "BodyDamageTakenPerStrengthPinnaclePresence",
+        "weightKey": [
+            "no_tier_2_eldritch_implicit",
+            "body_armour",
+            "default"
+        ],
+        "weightVal": [
+            0,
+            100,
+            0
+        ],
+        "modTags": {}
+    },
+    "DamageTakenPerStrengthEldritchImplicitPinnaclePresence6": {
+        "type": "Eater",
+        "affix": "",
+        "2": "While a Pinnacle Atlas Boss is in your Presence, 1% less Damage Taken per 140 Strength",
+        "statOrder": [
+            5251
+        ],
+        "level": 75,
+        "group": "BodyDamageTakenPerStrengthPinnaclePresence",
+        "weightKey": [
+            "no_tier_1_eldritch_implicit",
+            "body_armour",
+            "default"
+        ],
+        "weightVal": [
+            0,
+            100,
+            0
+        ],
+        "modTags": {}
+    },
+    "RecombinatorSpecialFireDamageToAttacksPerStrength": {
+        "type": "Prefix",
+        "affix": "Sentinel's",
+        "2": "Adds 2 to 4 Fire Damage to Attacks per 10 Strength",
+        "statOrder": [
+            9243
+        ],
+        "level": 68,
+        "group": "FireDamageToAttacksPerStrength",
+        "weightKey": [
+            "default"
+        ],
+        "weightVal": [
+            0
+        ],
+        "modTags": [
+            "elemental",
+            "fire",
+            "attack"
+        ]
+    }
+}

@@ -1,0 +1,1802 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathOfBuilding>
+	<Build bandit="Alira" ascendClassName="Inquisitor" targetVersion="3_0" pantheonMajorGod="TheBrineKing" viewMode="IMPORT" characterLevelAutoMode="false" level="96" mainSocketGroup="2" pantheonMinorGod="Tukohama" className="Templar">
+		<PlayerStat stat="AverageDamage" value="213952290.01024"/>
+		<PlayerStat stat="AverageBurstDamage" value="213952290.01024"/>
+		<PlayerStat stat="Speed" value="2.08"/>
+		<PlayerStat stat="PreEffectiveCritChance" value="99.6"/>
+		<PlayerStat stat="CritChance" value="99.6"/>
+		<PlayerStat stat="CritMultiplier" value="5.04"/>
+		<PlayerStat stat="HitChance" value="100"/>
+		<PlayerStat stat="TotalDPS" value="445020763.22131"/>
+		<PlayerStat stat="TotalDot" value="0"/>
+		<PlayerStat stat="TotalDotDPS" value="0"/>
+		<PlayerStat stat="CullingDPS" value="0"/>
+		<PlayerStat stat="ReservationDPS" value="0"/>
+		<PlayerStat stat="CombinedAvg" value="213952290.01024"/>
+		<PlayerStat stat="ManaCost" value="0"/>
+		<PlayerStat stat="ManaPercentCost" value="0"/>
+		<PlayerStat stat="ManaPerSecondCost" value="0"/>
+		<PlayerStat stat="ManaPercentPerSecondCost" value="0"/>
+		<PlayerStat stat="LifeCost" value="0"/>
+		<PlayerStat stat="LifePercentCost" value="0"/>
+		<PlayerStat stat="LifePerSecondCost" value="0"/>
+		<PlayerStat stat="LifePercentPerSecondCost" value="0"/>
+		<PlayerStat stat="ESCost" value="0"/>
+		<PlayerStat stat="ESPerSecondCost" value="0"/>
+		<PlayerStat stat="ESPercentPerSecondCost" value="0"/>
+		<PlayerStat stat="RageCost" value="0"/>
+		<PlayerStat stat="SoulCost" value="0"/>
+		<PlayerStat stat="Str" value="2490"/>
+		<PlayerStat stat="ReqStr" value="160"/>
+		<PlayerStat stat="Dex" value="117"/>
+		<PlayerStat stat="ReqDex" value="111"/>
+		<PlayerStat stat="Int" value="496"/>
+		<PlayerStat stat="ReqInt" value="155"/>
+		<PlayerStat stat="Devotion" value="0"/>
+		<PlayerStat stat="TotalEHP" value="78222.011997368"/>
+		<PlayerStat stat="PhysicalMaximumHitTaken" value="68217"/>
+		<PlayerStat stat="LightningMaximumHitTaken" value="49541"/>
+		<PlayerStat stat="FireMaximumHitTaken" value="58715"/>
+		<PlayerStat stat="ColdMaximumHitTaken" value="49541"/>
+		<PlayerStat stat="ChaosMaximumHitTaken" value="8978"/>
+		<PlayerStat stat="MainHandAccuracy" value="2795"/>
+		<PlayerStat stat="Life" value="6392"/>
+		<PlayerStat stat="Spec:LifeInc" value="98"/>
+		<PlayerStat stat="LifeUnreserved" value="6392"/>
+		<PlayerStat stat="LifeRecoverable" value="6392"/>
+		<PlayerStat stat="LifeUnreservedPercent" value="100"/>
+		<PlayerStat stat="LifeRegenRecovery" value="753.5"/>
+		<PlayerStat stat="LifeLeechGainPerHit" value="894.88"/>
+		<PlayerStat stat="Mana" value="909"/>
+		<PlayerStat stat="Spec:ManaInc" value="0"/>
+		<PlayerStat stat="ManaUnreserved" value="45"/>
+		<PlayerStat stat="ManaUnreservedPercent" value="4.950495049505"/>
+		<PlayerStat stat="ManaRegenRecovery" value="-2.4"/>
+		<PlayerStat stat="ManaLeechGainPerHit" value="90.9"/>
+		<PlayerStat stat="EnergyShield" value="797"/>
+		<PlayerStat stat="EnergyShieldRecoveryCap" value="797"/>
+		<PlayerStat stat="Spec:EnergyShieldInc" value="12"/>
+		<PlayerStat stat="EnergyShieldRegenRecovery" value="753.457"/>
+		<PlayerStat stat="EnergyShieldLeechGainPerHit" value="0"/>
+		<PlayerStat stat="Ward" value="0"/>
+		<PlayerStat stat="Rage" value="53"/>
+		<PlayerStat stat="RageRegenRecovery" value="0"/>
+		<PlayerStat stat="Evasion" value="18"/>
+		<PlayerStat stat="Spec:EvasionInc" value="0"/>
+		<PlayerStat stat="MeleeEvadeChance" value="0"/>
+		<PlayerStat stat="ProjectileEvadeChance" value="0"/>
+		<PlayerStat stat="Armour" value="24875"/>
+		<PlayerStat stat="Spec:ArmourInc" value="82"/>
+		<PlayerStat stat="PhysicalDamageReduction" value="88"/>
+		<PlayerStat stat="EffectiveBlockChance" value="47"/>
+		<PlayerStat stat="EffectiveSpellBlockChance" value="73.1808"/>
+		<PlayerStat stat="AttackDodgeChance" value="0"/>
+		<PlayerStat stat="SpellDodgeChance" value="0"/>
+		<PlayerStat stat="EffectiveSpellSuppressionChance" value="0"/>
+		<PlayerStat stat="FireResist" value="76"/>
+		<PlayerStat stat="FireResistOverCap" value="9"/>
+		<PlayerStat stat="ColdResist" value="71"/>
+		<PlayerStat stat="ColdResistOverCap" value="0"/>
+		<PlayerStat stat="LightningResist" value="71"/>
+		<PlayerStat stat="LightningResistOverCap" value="0"/>
+		<PlayerStat stat="ChaosResist" value="11"/>
+		<PlayerStat stat="ChaosResistOverCap" value="0"/>
+		<PlayerStat stat="EffectiveMovementSpeedMod" value="1.25"/>
+		<PlayerStat stat="FullDPS" value="445020763.22131"/>
+		<PlayerStat stat="FullDotDPS" value="0"/>
+		<FullDPSSkill skillPart="" value="445020763.22131" stat="Shaper&apos;s Devastation" source=""/>
+		<PlayerStat stat="PowerCharges" value="3"/>
+		<PlayerStat stat="PowerChargesMax" value="3"/>
+		<PlayerStat stat="FrenzyCharges" value="0"/>
+		<PlayerStat stat="FrenzyChargesMax" value="3"/>
+		<PlayerStat stat="EnduranceCharges" value="5"/>
+		<PlayerStat stat="EnduranceChargesMax" value="5"/>
+		<TimelessData socketFilter="true" socketFilterDistance="0" searchListFallback="" searchList="karui_notable_add_double_damage, 1, 0, 0
+karui_notable_add_intimidate, 1, 0, 0
+karui_notable_add_melee_crit_multi, 1, 0, 0
+karui_notable_add_percent_strength, 1, 0, 0
+karui_notable_add_rage_on_melee_hit, 1, 0, 0
+karui_notable_add_endurance_charge_on_kill, 1, 0, 0
+total_strength, 0.05, 0, 0" conquerorTypeId="1" devotionVariant2="1" jewelTypeId="2" devotionVariant1="1" jewelSocketId="26725" fallbackWeightModeIdx="3"/>
+	</Build>
+	<TreeView searchStr="混沌專精" zoomX="266.16668733882" showStatDifferences="true" zoomLevel="6" zoomY="278.84329057203"/>
+	<Skills sortGemsByDPSField="CombinedDPS" defaultGemQuality="0" activeSkillSet="1" showSupportGemTypes="ALL" defaultGemLevel="normalMaximum" showLegacyGems="false" sortGemsByDPS="true" showAltQualityGems="true">
+		<SkillSet id="1">
+			<Skill enabled="true" mainActiveSkillCalcs="1" slot="Body Armour" mainActiveSkill="1" includeInFullDPS="false" label="">
+				<Gem variantId="SupportPulverise" skillId="SupportPulverise" count="1" level="20" enableGlobal1="true" enabled="true" nameSpec="Pulverise" skillPart="1" gemId="Metadata/Items/Gems/SupportGemPulverise" quality="0" enableGlobal2="true" qualityId="Default"/>
+				<Gem variantId="Cyclone" skillId="Cyclone" count="1" level="20" enableGlobal1="true" enabled="true" nameSpec="Cyclone" gemId="Metadata/Items/Gems/SkillGemCyclone" quality="0" enableGlobal2="true" qualityId="Default"/>
+				<Gem variantId="SupportAwakenedVoidManipulation" skillId="SupportAwakenedVoidManipulation" count="1" level="5" enableGlobal1="true" enabled="true" nameSpec="Awakened Void Manipulation" gemId="Metadata/Items/Gems/SupportGemVoidManipulationPlus" quality="0" enableGlobal2="true" qualityId="Default"/>
+				<Gem variantId="SupportVolatility" skillId="SupportVolatility" count="1" level="20" enableGlobal1="true" enabled="true" nameSpec="Volatility" gemId="Metadata/Items/Gems/SupportGemVolatility" quality="0" enableGlobal2="true" qualityId="Default"/>
+				<Gem variantId="SupportInfusedChannelling" skillId="SupportInfusedChannelling" count="1" level="20" enableGlobal1="true" enabled="false" nameSpec="Infused Channelling" gemId="Metadata/Items/Gems/SupportGemStormBarrier" quality="0" enableGlobal2="true" qualityId="Default"/>
+				<Gem variantId="SupportAwakenedIncreasedAreaofEffect" skillId="SupportAwakenedIncreasedAreaofEffect" count="1" level="5" enableGlobal1="true" enabled="true" nameSpec="Awakened Increased Area of Effect" gemId="Metadata/Items/Gems/SupportGemIncreasedAreaOfEffectPlus" quality="0" enableGlobal2="true" qualityId="Default"/>
+				<Gem variantId="SupportVoidShockwave" skillId="SupportVoidShockwave" count="1" level="3" enableGlobal1="true" enabled="true" nameSpec="Void Shockwave" skillPart="1" gemId="Metadata/Items/Gems/SupportGemVoidShockwave" quality="0" enableGlobal2="true" qualityId="Default"/>
+				<Gem variantId="SupportWitheringTouch" skillId="SupportWitheringTouch" count="1" level="20" enableGlobal1="true" enabled="false" nameSpec="Withering Touch" gemId="Metadata/Items/Gems/SupportGemChaosAttacks" quality="0" enableGlobal2="true" qualityId="Default"/>
+				<Gem variantId="StaticStrike" skillId="StaticStrike" count="1" level="20" enableGlobal1="true" skillPartCalcs="2" enabled="false" nameSpec="Static Strike" skillPart="2" gemId="Metadata/Items/Gems/SkillGemStaticStrike" quality="20" enableGlobal2="true" qualityId="Default"/>
+			</Skill>
+			<Skill enabled="true" mainActiveSkillCalcs="1" slot="Weapon 1" mainActiveSkill="1" includeInFullDPS="true" label="" source="Item:27:Legacy of the Rose, Judgement Staff">
+				<Gem skillId="ShaperApparitionTeleportSlam" count="1" level="20" enableGlobal1="true" enabled="true" nameSpec="Shaper&apos;s Devastation" quality="0" enableGlobal2="false" qualityId="Default"/>
+			</Skill>
+			<Skill enabled="true" mainActiveSkillCalcs="1" slot="Weapon 1" mainActiveSkill="1" includeInFullDPS="false" label="">
+				<Gem variantId="SupportAwakenedVoidManipulation" skillId="SupportAwakenedVoidManipulation" count="1" level="5" enableGlobal1="true" enabled="true" nameSpec="Awakened Void Manipulation" gemId="Metadata/Items/Gems/SupportGemVoidManipulationPlus" quality="20" enableGlobal2="true" qualityId="Default"/>
+				<Gem variantId="SupportPulverise" skillId="SupportPulverise" count="1" level="20" enableGlobal1="true" enabled="true" nameSpec="Pulverise" gemId="Metadata/Items/Gems/SupportGemPulverise" quality="20" enableGlobal2="true" qualityId="Default"/>
+				<Gem variantId="SupportVolatility" skillId="SupportVolatility" count="1" level="20" enableGlobal1="true" enabled="true" nameSpec="Volatility" gemId="Metadata/Items/Gems/SupportGemVolatility" quality="20" enableGlobal2="true" qualityId="Default"/>
+				<Gem variantId="SupportConcentratedEffect" skillId="SupportConcentratedEffect" count="1" level="20" enableGlobal1="true" enabled="true" nameSpec="Concentrated Effect" gemId="Metadata/Items/Gems/SupportGemConcentratedEffect" quality="20" enableGlobal2="true" qualityId="Default"/>
+				<Gem variantId="SupportHypothermia" skillId="SupportHypothermia" count="1" level="20" enableGlobal1="true" enabled="true" nameSpec="Hypothermia" gemId="Metadata/Items/Gems/SupportGemDamageAgainstChilled" quality="0" enableGlobal2="true" qualityId="Default"/>
+				<Gem variantId="SupportIncreasedCriticalDamage" skillId="SupportIncreasedCriticalDamage" count="1" level="20" enableGlobal1="true" enabled="true" nameSpec="Increased Critical Damage" gemId="Metadata/Items/Gems/SupportGemIncreasedCriticalDamage" quality="20" enableGlobal2="true" qualityId="Default"/>
+			</Skill>
+			<Skill enabled="true" mainActiveSkillCalcs="1" slot="Gloves" mainActiveSkill="1" includeInFullDPS="false">
+				<Gem variantId="SupportCastWhenDamageTaken" skillId="SupportCastWhenDamageTaken" count="1" level="20" enableGlobal1="true" enabled="true" nameSpec="Cast when Damage Taken" gemId="Metadata/Items/Gems/SupportGemCastOnDamageTaken" quality="0" enableGlobal2="true" qualityId="Default"/>
+				<Gem variantId="ImmortalCall" skillId="ImmortalCall" count="1" level="20" enableGlobal1="true" enabled="true" nameSpec="Immortal Call" gemId="Metadata/Items/Gems/SkillGemImmortalCall" quality="0" enableGlobal2="true" qualityId="Default"/>
+			</Skill>
+			<Skill enabled="true" mainActiveSkillCalcs="1" slot="Gloves" mainActiveSkill="1" includeInFullDPS="false">
+				<Gem variantId="BloodAndSand" skillId="BloodAndSand" count="1" level="6" enableGlobal1="true" enabled="true" nameSpec="Blood and Sand" gemId="Metadata/Items/Gems/SkillGemBloodAndSand" quality="0" enableGlobal2="true" qualityId="Default"/>
+				<Gem variantId="FlameDash" skillId="FlameDash" count="1" level="20" enableGlobal1="true" enabled="true" nameSpec="Flame Dash" gemId="Metadata/Items/Gems/SkillGemFlameDash" quality="0" enableGlobal2="true" qualityId="Default"/>
+			</Skill>
+			<Skill enabled="true" mainActiveSkillCalcs="1" slot="Boots" mainActiveSkill="1" includeInFullDPS="false" label="">
+				<Gem variantId="Berserk" skillId="Berserk" count="1" level="21" enableGlobal1="true" enabled="true" nameSpec="Berserk" gemId="Metadata/Items/Gems/SkillGemBerserk" quality="20" enableGlobal2="true" qualityId="Default"/>
+			</Skill>
+			<Skill enabled="true" mainActiveSkillCalcs="1" slot="Boots" mainActiveSkill="1" includeInFullDPS="false" label="">
+				<Gem variantId="SummonSkitterbots" skillId="SummonSkitterbots" count="1" skillMinionSkill="1" level="20" enableGlobal1="true" enabled="true" nameSpec="Summon Skitterbots" gemId="Metadata/Items/Gems/SkillGemSummonSkitterbots" skillMinionSkillCalcs="1" quality="0" enableGlobal2="true" skillMinion="SkitterbotCold" qualityId="Default"/>
+			</Skill>
+			<Skill enabled="true" mainActiveSkillCalcs="1" slot="Boots" mainActiveSkill="1" includeInFullDPS="false">
+				<Gem variantId="PurityOfElements" skillId="PurityOfElements" count="1" level="20" enableGlobal1="true" enabled="true" nameSpec="Purity of Elements" gemId="Metadata/Items/Gems/SkillGemPurity" quality="0" enableGlobal2="true" qualityId="Default"/>
+			</Skill>
+			<Skill enabled="true" mainActiveSkillCalcs="2" slot="Helmet" mainActiveSkill="2" includeInFullDPS="false">
+				<Gem variantId="Despair" skillId="Despair" count="1" level="21" enableGlobal1="true" enabled="true" nameSpec="Despair" gemId="Metadata/Items/Gems/SkillGemVulnerability" quality="0" enableGlobal2="true" qualityId="Default"/>
+				<Gem variantId="BrandSupport" skillId="BrandSupport" count="1" level="20" enableGlobal1="true" enabled="true" nameSpec="Arcanist Brand" gemId="Metadata/Items/Gems/SkillGemArcanistBrand" quality="0" enableGlobal2="true" qualityId="Default"/>
+			</Skill>
+			<Skill enabled="true" mainActiveSkillCalcs="1" slot="Helmet" mainActiveSkill="1" includeInFullDPS="false" label="">
+				<Gem variantId="SupportDivineBlessing" skillId="SupportDivineBlessing" count="1" level="20" enableGlobal1="true" enabled="true" nameSpec="Divine Blessing" gemId="Metadata/Items/Gems/SupportGemDivineBlessing" quality="0" enableGlobal2="true" qualityId="Default"/>
+				<Gem variantId="Determination" skillId="Determination" count="1" level="21" enableGlobal1="true" enabled="true" nameSpec="Determination" gemId="Metadata/Items/Gems/SkillGemDetermination" quality="0" enableGlobal2="true" qualityId="Default"/>
+			</Skill>
+			<Skill enabled="true" mainActiveSkillCalcs="1" slot="Weapon 1" mainActiveSkill="1" includeInFullDPS="false" label="" source="Item:27:Legacy of the Rose, Judgement Staff">
+				<Gem skillId="SummonShaperApparition" count="1" level="20" enableGlobal1="true" enabled="true" nameSpec="Summon Shaper Memory" quality="0" enableGlobal2="false" qualityId="Default"/>
+			</Skill>
+			<Skill enabled="true" mainActiveSkillCalcs="1" mainActiveSkill="1" includeInFullDPS="false" label="On Kill Monster Explosion" source="Explode">
+				<Gem skillId="EnemyExplode" count="nil" level="1" enableGlobal1="nil" enabled="true" nameSpec="" skillPart="1" quality="0" enableGlobal2="nil"/>
+			</Skill>
+		</SkillSet>
+	</Skills>
+	<Import exportParty="false"/>
+	<Items useSecondWeaponSet="false" showStatDifferences="true" activeItemSet="1">
+		<Item id="1">
+			Rarity: RARE
+Gnarled Husk
+Impaling Uulgraft
+Unique ID: 19c33925d6b2bee84c0b9d27660a72b32b601abbb1f678723382b48cea584ba1
+Item Level: 85
+LevelReq: 80
+Implicits: 2
+4% chance to Impale Enemies on Hit with Attacks
+Uses level 30 Violent Desire
+15% increased maximum Life
+84% increased chance to find Provisioning Wombgifts
+Violent Desire used by this Graft also grants 10% increased Attack Speed
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+		</Item>
+		<Item id="2">
+			Rarity: RARE
+Fate Whorl
+Sapphire Ring
+Unique ID: a8b9ae268dc1be25b426cf682eca1741aea86f35c08bae6215a65efe67a91739
+Item Level: 83
+LevelReq: 65
+Implicits: 1
++24% to Cold Resistance
++129 to Strength
+-242 to Accuracy Rating
++259 to maximum Life
+160% increased Mana Regeneration Rate
+100% reduced Elemental Damage with Attack Skills
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+		</Item>
+		<Item id="3">
+			Rarity: RARE
+Pulsating Mother
+Battering Uulgraft
+Unique ID: 01a60e2b3ec84ace7e21270e07c9e5aea5bdcf4a43b9c699d3a5c1cf5a16038d
+Item Level: 85
+LevelReq: 80
+Implicits: 2
+7% reduced Enemy Stun Threshold
+Uses level 30 Return to Dust
+15% increased maximum Life
+31% increased chance to find Lavish Wombgifts
+Skills used by this Graft have 26% increased Cooldown Recovery Rate
+Skills used by this Graft deal 28% increased Damage
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+		</Item>
+		<Item id="4">
+			Rarity: RARE
+Doom Turn
+Gold Ring
+Unique ID: e107a2fddc2a78afb5b1a6979b4423607f950db5a588d27173d762ae13fe5638
+Warlord Item
+Item Level: 83
+LevelReq: 65
+Implicits: 1
+11% increased Rarity of Items found
++126 to Strength
+-57 to maximum Energy Shield
++230 to maximum Life
+135% reduced Mana Regeneration Rate
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+		</Item>
+		<Item id="5">
+			Rarity: UNIQUE
+Rathpith Globe
+Titanium Spirit Shield
+Energy Shield: 212
+EnergyShieldBasePercentile: 0.201
+Unique ID: e332620b79155f457ba4100e704119f30349d28ee92b6164e397fe685a202683
+Item Level: 86
+Quality: 20
+Sockets: R-R-B
+LevelReq: 68
+Implicits: 0
+11% Chance to Block Spell Damage
+156% increased Energy Shield
+10% increased maximum Life
+Sacrifice 10% of your Life when you Use or Trigger a Spell Skill
+5% increased Spell Critical Strike Chance per 100 Player Maximum Life
+5% increased Spell Damage per 100 Player Maximum Life
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+		</Item>
+		<Item id="6">
+			Rarity: RARE
+Sorrow Clutches
+Warlock Gloves
+Energy Shield: 226
+EnergyShieldBasePercentile: 1
+Unique ID: 7c8c4d1675833a06a2d23696970778419b97835f3d38199e4b9c4415db26d3c5
+Item Level: 87
+Quality: 20
+Sockets: R-G-R-R
+LevelReq: 84
+Implicits: 2
+3% increased Damage per 100 Strength
+15% chance to Intimidate Enemies for 4 seconds on Hit
+{fractured}+541 to Accuracy Rating
++54 to Strength
++14 to maximum Energy Shield
+94% increased Energy Shield
++107 to maximum Life
+{crafted}+20% to Fire and Lightning Resistances
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+		</Item>
+		<Item id="7">
+			Rarity: RARE
+Dragon Wrap
+Twilight Regalia
+Energy Shield: 1209
+EnergyShieldBasePercentile: 0.924
+Unique ID: f8380e7c2ba3fecf6c9eefd0d3d5f6d21fe86398598d1cbe2f4486674a57e65e
+Item Level: 86
+Quality: 24
+Sockets: W-W-B-W-W-W
+LevelReq: 84
+Implicits: 2
++9% to all Elemental Resistances
+13% increased effect of Non-Curse Auras from your Skills
+{fractured}+58 to Strength
++99 to maximum Energy Shield
+145% increased Energy Shield
++46% to Fire Resistance
+16% increased Stun and Block Recovery
+{crafted}6% increased Attributes
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+		</Item>
+		<Item id="8">
+			Rarity: UNIQUE
+Replica Frostbreath
+Ornate Mace
+Unique ID: 9493f9026c9a2cfd92297e3d4fa38adcc2628e34457ac3efcc47ba514745a757
+Item Level: 70
+Quality: 20
+Sockets: G-G-R
+LevelReq: 50
+Implicits: 1
+15% reduced Enemy Stun Threshold
+Adds 55 to 88 Chaos Damage
+14% increased Attack Speed
++24% to Chaos Resistance
+Your Chaos Damage can Chill
+Attacks with this Weapon deal Double Damage to Chilled Enemies
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+		</Item>
+		<Item id="9">
+			Rarity: RARE
+Woe Gyre
+Two-Stone Ring
+Unique ID: 12762215ea821af64b2046e79108fe40e47b1d1b3dc2e58760b5b41b7ecb2c6c
+Warlord Item
+Item Level: 83
+LevelReq: 65
+Implicits: 1
++16% to Fire and Lightning Resistances
++66 to Strength
++45 to Intelligence
+Adds 8 to 14 Physical Damage to Attacks
++102 to maximum Life
++16% to all Elemental Resistances
+{crafted}Regenerate 25 Life per second
+{crafted}+43 to maximum Mana
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+		</Item>
+		<Item id="10">
+			Rarity: UNIQUE
+Foulborn Meginord&apos;s Girdle
+Heavy Belt
+Unique ID: 06dabc69b6f2715bd349bda70c99285ee2bcc0c39ccaa39e72a1b7fa6f4d6c03
+Item Level: 75
+LevelReq: 8
+Implicits: 1
++42 to Strength
++30 to Strength
+Adds 10 to 20 Physical Damage to Attacks
+10% increased maximum Life
++20% to Cold Resistance
+{mutated}18% increased Strength
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+		</Item>
+		<Item id="11">
+			Rarity: UNIQUE
+Replica Alberon&apos;s Warpath
+Soldier Boots
+Armour: 342
+ArmourBasePercentile: 0.5455
+Energy Shield: 23
+EnergyShieldBasePercentile: 0.5833
+Unique ID: 83f81c3208b542a2526e9dfaca73ced405291849b194302a83964296e0db7623
+Item Level: 84
+Quality: 20
+Sockets: R-R-B-R
+LevelReq: 49
+Implicits: 0
+18% increased Strength
++191 to Armour
++19% to Chaos Resistance
+25% increased Movement Speed
+Cannot deal non-Chaos Damage
+Adds 1 to 80 Chaos Damage to Attacks per 80 Strength
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+		</Item>
+		<Item id="12">
+			Rarity: UNIQUE
+Crown of Eyes
+Hubris Circlet
+Energy Shield: 234
+EnergyShieldBasePercentile: 0.1611
+Unique ID: 9943203a50498649ddc14077641c007620edd733582d29080e3939f1b182f4b2
+Item Level: 72
+Quality: 20
+Sockets: R-G-R-B
+LevelReq: 69
+Implicits: 0
++330 to Accuracy Rating
+138% increased Energy Shield
+-30% to Fire Resistance
+0.57% of Attack Damage Leeched as Life
+0.35% of Attack Damage Leeched as Mana
+Increases and Reductions to Spell Damage also apply to Attacks at 150% of their value
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+		</Item>
+		<Item id="13">
+			Rarity: UNIQUE
+Foulborn Astramentis
+Onyx Amulet
+Unique ID: 30a47bdbf09f374cb519e6269b4696938c6104b2196c86d9bb4338665df569a6
+Item Level: 83
+LevelReq: 20
+Implicits: 2
+{crafted}Allocates Force of Darkness
++19 to all Attributes
++116 to all Attributes
+{mutated}+7% to Chaos Resistance
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+		</Item>
+		<Item id="14">
+			Rarity: UNIQUE
+Grasping Nightshade
+Sporebloom Tincture
+Unique ID: a3e8df0372cad4a28930aeb977aab3bc5e648ca5f577272c12a759d2ee62f749
+Item Level: 71
+Quality: 0
+Implicits: 2
+25% chance to Blind Enemies on Hit with Melee Weapons
+30% increased Effect of Blind from Melee Weapons
+Melee Weapon Hits Inflict 3 Withered Debuffs for 2 seconds
+28% chance to inflict a Grasping Vine on Melee Weapon Hit
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+		</Item>
+		<Item id="15">
+			Rarity: MAGIC
+Prudent Divine Life Flask of Alleviation
+Unique ID: 1297ff2e0d0ffb973b146154e6ae01dd025341468e156d3ef79f9037c8bb8017
+Item Level: 80
+Quality: 22
+LevelReq: 60
+Implicits: 0
+101% more Recovery if used while on Low Life
+Grants Immunity to Bleeding for 10 seconds if used while Bleeding
+Grants Immunity to Corrupted Blood for 10 seconds if used while affected by Corrupted Blood
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+		</Item>
+		<Item id="16">
+			Rarity: UNIQUE
+Doedre&apos;s Elixir
+Greater Mana Flask
+Unique ID: 531737fe7aaab3758db754156a29ce73da23dfcaa19b080d4cfddd9752bcf108
+Item Level: 49
+Quality: 0
+LevelReq: 12
+Implicits: 0
+281% increased Charges per use
+Removes 80% of your maximum Energy Shield on use
+You take 50% of your maximum Life as Chaos Damage on use
+Gain 2 Endurance Charges on use
+Gain 2 Frenzy Charges on use
+Gain 3 Power Charges on use
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+		</Item>
+		<Item id="17">
+			Rarity: UNIQUE
+Blood of the Karui
+Sanctified Life Flask
+Unique ID: e0c6af2f3ce85db4654f1d2f42e1dae7169143ca10eec744c7d9326dc2f451ac
+Item Level: 79
+Quality: 0
+LevelReq: 50
+Implicits: 0
+50% increased Life Recovered
+42% reduced Recovery rate
+Recover Full Life at the end of the Effect
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+		</Item>
+		<Item id="18">
+			Rarity: UNIQUE
+Replica Lavianga&apos;s Spirit
+Sanctified Mana Flask
+Unique ID: c8e1fca0424d2ef7f9e28eea6812106f46933dbc4e549ba346e0eabe8959e145
+Item Level: 85
+Quality: 0
+LevelReq: 50
+Implicits: 0
+50% increased Amount Recovered
+50% reduced Recovery rate
+14% increased Attack Speed during Effect
+6% increased Cast Speed during Effect
+10% increased Mana Cost of Skills during Effect
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+		</Item>
+		<Item id="19">
+			Rarity: UNIQUE
+Split Personality
+Crimson Jewel
+Unique ID: 6cc9ea6f4d0fb7ebfa1529a8b0e237e6143b6fb992b5a51f3ee429947c823145
+Item Level: 84
+Implicits: 0
+This Jewel&apos;s Socket has 25% increased effect per Allocated Passive Skill between
+it and your Class&apos; starting location
++5 to Strength
++5 to maximum Life
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+		</Item>
+		<Item id="20">
+			Rarity: UNIQUE
+Dissolution of the Flesh
+Crimson Jewel
+Unique ID: 80a2c2193a6cc088240c576ad7d50b1606d13451883ce466622cced458e84908
+Item Level: 85
+Implicits: 0
+Removes all Energy Shield
+Life that would be lost by taking Damage is instead Reserved
+until you take no Damage to Life for 2 seconds
+29% more Maximum Life
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+		</Item>
+		<Item id="21">
+			Rarity: UNIQUE
+Efficient Training
+Crimson Jewel
+Unique ID: 1bc7b414a85925077fe12f6947131b1c79aa0d91859793393d14df60ae1985c9
+Item Level: 78
+Radius: Large
+Implicits: 0
++23 to Strength
+Intelligence from Passives in Radius is Transformed to Strength
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+		</Item>
+		<Item id="22">
+			Rarity: RARE
+Luminous Curio
+Large Cluster Jewel
+Unique ID: 5221c938b3447d6fd14a62f0d8cade618a37c109c4deba24f98a996096d2e104
+Item Level: 78
+LevelReq: 60
+Implicits: 3
+{crafted}Adds 8 Passive Skills
+{crafted}2 Added Passive Skills are Jewel Sockets
+{crafted}Added Small Passive Skills grant: Staff Attacks deal 12% increased Damage with Hits and Ailments
+Added Small Passive Skills grant: Mace or Sceptre Attacks deal 12% increased Damage with Hits and Ailments
+Added Small Passive Skills also grant: +4% to Lightning Resistance
+1 Added Passive Skill is Martial Prowess
+1 Added Passive Skill is Overlord
+1 Added Passive Skill is Weight Advantage
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+		</Item>
+		<Item id="23">
+			Rarity: UNIQUE
+Inertia
+Crimson Jewel
+Unique ID: 6a665dca4a3981ce72e26f74bd23da4de62222819d3fcaa686d948a8254748da
+Item Level: 83
+Radius: Large
+Implicits: 0
++24 to Strength
+Dexterity from Passives in Radius is Transformed to Strength
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+		</Item>
+		<Item id="24">
+			Rarity: UNIQUE
+Watcher&apos;s Eye
+Prismatic Jewel
+Unique ID: 0a7f60afb365a94404f8588199e44aa7d1975b9369fe97489caa7b657fee94a1
+Item Level: 85
+Implicits: 0
+4% increased maximum Energy Shield
+6% increased maximum Life
+6% increased maximum Mana
++44% to Chaos Resistance while affected by Purity of Elements
+Gain 30 Life per Enemy Hit while affected by Vitality
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+		</Item>
+		<Item id="25">
+			Rarity: UNIQUE
+Split Personality
+Crimson Jewel
+Unique ID: 38c1b8fb5dedde8171f3d722a606fbe4144dbb1a624f697e877f346e8c4154c1
+Item Level: 84
+Implicits: 0
+This Jewel&apos;s Socket has 25% increased effect per Allocated Passive Skill between
+it and your Class&apos; starting location
++5 to Strength
++5 to maximum Life
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+		</Item>
+		<Item id="26">
+			Rarity: UNIQUE
+Lethal Pride
+Timeless Jewel
+Unique ID: 2a4bf6988a6158ac9de25927415d0651ea25d7ad7bf5431a49b1d065915adc6d
+Item Level: 80
+Radius: Large
+Implicits: 0
+Commanded leadership over 13800 warriors under Akoya
+Passives in radius are Conquered by the Karui
+Historic
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+		</Item>
+		<Item id="27">
+			Rarity: UNIQUE
+Legacy of the Rose
+Judgement Staff
+Unique ID: 213d0af00d660519c65a4d9574446b44c745ed03975b750d2a49845a690008e8
+Item Level: 86
+Quality: 20
+Sockets: R R R B B B
+LevelReq: 68
+Implicits: 1
++25% Chance to Block Attack Damage while wielding a Staff
+Grants Level 20 Summon Shaper Memory
+Grants Level 20 Shaper&apos;s Devastation, which will be used by Shaper Memory
+236% increased Physical Damage
+40% increased Cast Speed
++5 to Level of all Spell Skill Gems
+Gain 1 Remembrance when you spend a total of 200 Energy
+Shield with no Shaper Memory Summoned
+Maximum 10 Remembrance
+Eldritch Battery
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="10" range="0.5"/>
+		</Item>
+		<Item id="28">
+			Rarity: UNIQUE
+The Iron Fortress
+Crusader Plate
+Armour: 1136
+ArmourBasePercentile: 0.0362
+Item Level: 86
+Quality: 0
+Sockets: R R
+LevelReq: 59
+Implicits: 1
++2 to Level of Socketed Trap or Mine Gems
++1% Chance to Block Attack Damage per 50 Strength
+Chance to Block Spell Damage is Unlucky
++113 to Strength
+88% increased Armour
+10% reduced Movement Speed
+Strength&apos;s Damage Bonus instead grants 3% increased Melee
+Physical Damage per 10 Strength
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+		</Item>
+		<Item id="29">
+			Rarity: UNIQUE
+Split Personality
+Crimson Jewel
+Item Level: 84
+Limited to: 2
+Implicits: 0
+This Jewel&apos;s Socket has 25% increased effect per Allocated Passive Skill between
+it and your Class&apos; starting location
++5 to Strength
++5 to Intelligence
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+		</Item>
+		<Item id="30">
+			Rarity: UNIQUE
+Replica Soul Tether
+Cloth Belt
+Item Level: 85
+LevelReq: 48
+Implicits: 1
+17% increased Stun and Block Recovery
+Quality (Attribute Modifiers): +20%
++45 to Strength
+Gain 4% of Maximum Life as Extra Maximum Energy Shield
+Corrupted Soul
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+		</Item>
+		<Item id="31">
+			Rarity: RARE
+Storm Nail
+Topaz Ring
+Item Level: 83
+LevelReq: 59
+Implicits: 2
+{crafted}Your Empowering Towers have 25% increased Range
++21% to Lightning Resistance
++102 to Strength
++107 to Intelligence
+40% reduced Global Accuracy Rating
+-107 to maximum Mana
+37% reduced Light Radius
+Mirrored
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+		</Item>
+		<Item id="32">
+			Rarity: RARE
+Dusk Band
+Gold Ring
+Item Level: 83
+LevelReq: 65
+Implicits: 1
+15% increased Rarity of Items found
++132 to Strength
+Adds 32 to 60 Fire Damage to Attacks against you
+-537 to Accuracy Rating
+-50 to maximum Energy Shield
++107 to maximum Life
++85% to Lightning Resistance
+Mirrored
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+		</Item>
+		<Item id="33">
+			Rarity: MAGIC
+Powerful Large Cluster Jewel of the Bear
+Item Level: 85
+LevelReq: 67
+Implicits: 3
+{crafted}Adds 9 Passive Skills
+{crafted}2 Added Passive Skills are Jewel Sockets
+{crafted}Added Small Passive Skills grant: Staff Attacks deal 12% increased Damage with Hits and Ailments
+Added Small Passive Skills grant: Mace or Sceptre Attacks deal 12% increased Damage with Hits and Ailments
+Added Small Passive Skills also grant: +7 to Strength
+Added Small Passive Skills have 35% increased Effect
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+		</Item>
+		<Item id="34">
+			Rarity: UNIQUE
+Foulborn Meginord&apos;s Girdle
+Heavy Belt
+Unique ID: 06dabc69b6f2715bd349bda70c99285ee2bcc0c39ccaa39e72a1b7fa6f4d6c03
+Item Level: 75
+LevelReq: 8
+Implicits: 1
++42 to Strength
++30 to Strength
+Adds 10 to 20 Physical Damage to Attacks
+10% increased maximum Life
++20% to Cold Resistance
+{mutated}18% increased Strength
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+		</Item>
+		<Item id="35">
+			Rarity: UNIQUE
+Unnatural Instinct
+Viridian Jewel
+Unique ID: d7f932fe3e871f5b9cf6d3653f46e76f83efafdfaa976ef36caa25b378729b0b
+Item Level: 86
+Radius: Small
+Limited to: 1
+Implicits: 1
+7% increased Effect of Non-Damaging Ailments
+Allocated Small Passive Skills in Radius grant nothing
+Grants all bonuses of Unallocated Small Passive Skills in Radius
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+		</Item>
+		<Item id="36">
+			Rarity: UNIQUE
+Unnatural Instinct
+Viridian Jewel
+Unique ID: d7f932fe3e871f5b9cf6d3653f46e76f83efafdfaa976ef36caa25b378729b0b
+Item Level: 86
+Radius: Small
+Limited to: 1
+Implicits: 1
+7% increased Effect of Non-Damaging Ailments
+Allocated Small Passive Skills in Radius grant nothing
+Grants all bonuses of Unallocated Small Passive Skills in Radius
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+		</Item>
+		<Item id="37">
+			Rarity: UNIQUE
+The Light of Meaning
+Prismatic Jewel
+Unique ID: 5dc536ee1898444148895cb6bb61ad22998e1d55ff404169cd5c3457133cbf42
+Item Level: 85
+Radius: Large
+Limited to: 1
+Implicits: 0
+Passive Skills in Radius also grant 6% increased Physical Damage
+			<ModRange id="1" range="0.5"/>
+		</Item>
+		<Item id="38">
+			Rarity: UNIQUE
+The Light of Meaning
+Prismatic Jewel
+Item Level: 85
+Radius: Large
+Limited to: 1
+Implicits: 0
+Passive Skills in Radius also grant 6% increased Chaos Damage
+			<ModRange id="1" range="0.5"/>
+		</Item>
+		<Item id="39">
+			Rarity: UNIQUE
+Foulborn The Iron Fortress
+Crusader Plate
+Armour: 1423
+ArmourBasePercentile: 0.2569
+Unique ID: b5cc3be218a292258114601b17e08153acc014dfdd893a035986c58f61b8b40e
+Item Level: 83
+Quality: 20
+Sockets: B-R-R-G-R-G
+LevelReq: 59
+Implicits: 0
+Chance to Block Spell Damage is Unlucky
++119 to Strength
+90% increased Armour
+10% reduced Movement Speed
+Strength&apos;s Damage Bonus instead grants 3% increased Melee
+Physical Damage per 10 Strength
+{mutated}+1% Chance to Block Spell Damage per 50 Strength
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+		</Item>
+		<Item id="40" variant="1">
+			Rarity: UNIQUE
+Lethal Pride [12892; 7; Duelist]
+Timeless Jewel
+League: Legion
+Variant: Kaom (Strength of Blood)
+Variant: Rakiata (Tempered by War)
+Variant: Akoya (Chainbreaker)
+Selected Variant: 1
+LevelReq: 20
+Radius: Large
+Limited to: 1
+Implicits: 0
+{variant:1}Commanded leadership over 12892 warriors under Kaom
+{variant:2}Commanded leadership over 12892 warriors under Rakiata
+{variant:3}Commanded leadership over 12892 warriors under Akoya
+Passives in radius are Conquered by the Karui
+Historic
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+		</Item>
+		<Item id="41">
+			Rarity: UNIQUE
+Lethal Pride
+Timeless Jewel
+Item Level: 84
+Radius: Large
+Limited to: 1
+Implicits: 0
+Commanded leadership over 12892 warriors under Akoya
+Passives in radius are Conquered by the Karui
+Historic
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+		</Item>
+		<Item id="42">
+			Rarity: UNIQUE
+Lethal Pride
+Timeless Jewel
+Item Level: 84
+Radius: Large
+Limited to: 1
+Implicits: 0
+Commanded leadership over 14435 warriors under Kaom
+Passives in radius are Conquered by the Karui
+Historic
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+		</Item>
+		<Item id="43">
+			Rarity: RARE
+Carrion Ornament
+Large Cluster Jewel
+Item Level: 85
+LevelReq: 67
+Implicits: 3
+{crafted}Adds 12 Passive Skills
+{crafted}2 Added Passive Skills are Jewel Sockets
+{crafted}Added Small Passive Skills grant: 10% increased Spell Damage
+Added Small Passive Skills also grant: +7 to Strength
+Added Small Passive Skills have 35% increased Effect
+1 Added Passive Skill is Essence Rush
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+		</Item>
+		<Item id="44">
+			Rarity: UNIQUE
+Bound By Destiny
+Prismatic Jewel
+Unique ID: ccf9262e3977a0173ed38a25a78b6faba6419585a00061889eba64aafecef9b2
+Item Level: 87
+Implicits: 0
+15% increased Strength if 2 Warlord Items are Equipped
+13% increased Movement Speed if 4 Hunter Items are Equipped
++1 to Level of all non-Exceptional Support Gems if 6 Shaper Items are Equipped
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+		</Item>
+		<Item id="45">
+			Rarity: UNIQUE
+Eyes of the Greatwolf
+Greatwolf Talisman
+Talisman Tier: 4
+Item Level: 83
+LevelReq: 52
+Implicits: 3
+{crafted}Allocates Force of Darkness
+26% increased Attributes
+42% increased Global Physical Damage
+Implicit Modifier magnitudes are doubled
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+		</Item>
+		<Item id="46">
+			Rarity: UNIQUE
+Eyes of the Greatwolf
+Greatwolf Talisman
+Talisman Tier: 4
+Item Level: 85
+LevelReq: 52
+Implicits: 3
+{crafted}Allocates Force of Darkness
+32% increased Attributes
+48% increased Fire Damage
+Quality (Attribute Modifiers): +19%
+Implicit Modifier magnitudes are doubled
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+		</Item>
+		<Item id="47">
+			Rarity: UNIQUE
+Eyes of the Greatwolf
+Greatwolf Talisman
+Talisman Tier: 4
+Item Level: 80
+LevelReq: 52
+Implicits: 3
+{crafted}Allocates Force of Darkness
+34% increased Attributes
+16% increased maximum Life
+Quality (Attribute Modifiers): +19%
+Implicit Modifier magnitudes are doubled
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+		</Item>
+		<Item id="48">
+			Rarity: UNIQUE
+Forbidden Flesh
+Cobalt Jewel
+Item Level: 86
+Limited to: 1
+Requires Class Templar
+Implicits: 0
+Allocates Ritual of Awakening if you have the matching modifier on Forbidden Flame
+Corrupted
+			<ModRange id="1" range="0.5"/>
+		</Item>
+		<Item id="49">
+			Rarity: RELIC
+Forbidden Flame
+Crimson Jewel
+Item Level: 84
+Limited to: 1
+Requires Class Templar
+Implicits: 0
+Allocates Ritual of Awakening if you have the matching modifier on Forbidden Flesh
+Corrupted
+Foil Unique (Celestial Quartz)
+			<ModRange id="1" range="0.5"/>
+		</Item>
+		<Item id="50">
+			Rarity: RARE
+Eagle Scar
+Viridian Jewel
+Item Level: 85
+Implicits: 1
+Minions deal 4% increased Damage
++10 to Strength and Intelligence
+16% increased Trap Damage
++14% to Melee Critical Strike Multiplier
+5% increased maximum Life
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+		</Item>
+		<Item id="51">
+			Rarity: RARE
+Viper Curio
+Crimson Jewel
+Item Level: 85
+Implicits: 0
++9 to Strength and Dexterity
++9 to Strength and Intelligence
++15% to Critical Strike Multiplier with Two Handed Melee Weapons
+6% increased maximum Life
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+		</Item>
+		<Item id="52">
+			Rarity: RARE
+Kraken Shard
+Large Cluster Jewel
+Item Level: 84
+LevelReq: 67
+Implicits: 3
+{crafted}Adds 9 Passive Skills
+{crafted}2 Added Passive Skills are Jewel Sockets
+{crafted}Added Small Passive Skills grant: 10% increased Spell Damage
+Added Small Passive Skills also grant: +3% to all Elemental Resistances
+Added Small Passive Skills also grant: +3 to Strength
+Added Small Passive Skills have 35% increased Effect
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+		</Item>
+		<Item id="53">
+			Rarity: UNIQUE
+Lethal Pride
+Timeless Jewel
+Item Level: 84
+Radius: Large
+Limited to: 1
+Implicits: 0
+Commanded leadership over 12161 warriors under Akoya
+Passives in radius are Conquered by the Karui
+Historic
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+		</Item>
+		<Item id="54" variant="3">
+			Rarity: UNIQUE
+Bottled Faith
+Sulphur Flask
+League: Synthesis
+Variant: Pre 3.15.0
+Variant: Pre 3.16.0
+Variant: Current
+Selected Variant: 3
+Quality: 20
+LevelReq: 27
+Implicits: 1
+Creates Consecrated Ground on Use
+{variant:1}{range:0.5}(30-50)% increased Duration
+{variant:2}{range:0.5}(20-40)% increased Duration
+{variant:3}{range:0.5}(30-15)% reduced Duration
+Consecrated Ground created by this Flask has Tripled Radius
+{variant:1}{range:0.5}+(1-2)% to Critical Strike Chance against Enemies on Consecrated Ground during Effect
+{range:1}Consecrated Ground created during Effect applies (7-10)% increased Damage taken to Enemies
+{variant:2,3}{range:1}(100-150)% increased Critical Strike Chance against Enemies on Consecrated Ground during Effect
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="1"/>
+			<ModRange id="9" range="1"/>
+		</Item>
+		<Item id="55" variant="4">
+			Rarity: UNIQUE
+Rumi&apos;s Concoction
+Granite Flask
+Variant: Pre 1.3.0
+Variant: Pre 2.5.0
+Variant: Pre 3.15.0
+Variant: Current
+Selected Variant: 4
+Quality: 20
+LevelReq: 68
+Implicits: 0
+{variant:1}{range:0.5}(30-40)% Chance to Block Attack Damage during Effect
+{variant:2}{range:0.5}(20-30)% Chance to Block Attack Damage during Effect
+{variant:3}{range:0.5}(14-20)% Chance to Block Attack Damage during Effect
+{variant:4}{range:1}(8-12)% Chance to Block Attack Damage during Effect
+{variant:1}{range:0.5}(15-20)% Chance to Block Spell Damage during Effect
+{variant:2}{range:0.5}(10-15)% Chance to Block Spell Damage during Effect
+{variant:3}{range:0.5}(6-10)% Chance to Block Spell Damage during Effect
+{variant:4}{range:1}(4-6)% Chance to Block Spell Damage during Effect
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="1"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+			<ModRange id="9" range="1"/>
+		</Item>
+		<Item id="56">
+			Rarity: RARE
+Horror Hold
+Ruby Ring
+Warlord Item
+Item Level: 83
+LevelReq: 65
+Implicits: 1
++25% to Fire Resistance
++132 to Strength
+Adds 27 to 50 Cold Damage to Attacks
+-162 to maximum Mana
++37% to all Elemental Resistances
+Lose 42 Life per Enemy Killed
+Mirrored
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+		</Item>
+		<Item id="57">
+			Rarity: RARE
+Miracle Gyre
+Two-Stone Ring
+Warlord Item
+Item Level: 83
+LevelReq: 59
+Implicits: 1
++16% to Cold and Lightning Resistances
++101 to Strength
++89 to Intelligence
+Adds 9 to 23 Physical Damage to Attacks against you
+-27 to maximum Life
++52% to Fire Resistance
+Mirrored
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+		</Item>
+		<Item id="58">
+			Rarity: UNIQUE
+Crown of Eyes
+Hubris Circlet
+Energy Shield: 196
+EnergyShieldBasePercentile: 0.2542
+Item Level: 77
+Quality: 0
+Sockets: B B B B
+LevelReq: 69
+Implicits: 1
+29% increased Effect of Shock
++312 to Accuracy Rating
+136% increased Energy Shield
+-30% to Fire Resistance
+0.47% of Attack Damage Leeched as Life
+0.22% of Attack Damage Leeched as Mana
+Increases and Reductions to Spell Damage also apply to Attacks at 150% of their value
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+		</Item>
+		<Item id="59">
+			Rarity: UNIQUE
+The Iron Fortress
+Crusader Plate
+Armour: 1308
+ArmourBasePercentile: 0.9313
+Item Level: 84
+Quality: 0
+Sockets: R-R B
+LevelReq: 59
+Implicits: 1
+41% increased Damage
++1% Chance to Block Attack Damage per 50 Strength
+Chance to Block Spell Damage is Unlucky
++116 to Strength
+91% increased Armour
+10% reduced Movement Speed
+Strength&apos;s Damage Bonus instead grants 3% increased Melee
+Physical Damage per 10 Strength
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+		</Item>
+		<Item id="60">
+			Rarity: UNIQUE
+The Iron Fortress
+Crusader Plate
+Armour: 1308
+ArmourBasePercentile: 0.9313
+Item Level: 84
+Quality: 0
+Sockets: R-R B
+LevelReq: 59
+Implicits: 1
+41% increased Damage
++1% Chance to Block Attack Damage per 50 Strength
+Chance to Block Spell Damage is Unlucky
++118 to Strength
+91% increased Armour
+10% reduced Movement Speed
+Strength&apos;s Damage Bonus instead grants 3% increased Melee
+Physical Damage per 10 Strength
+Corrupted
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+		</Item>
+		<Item id="61">
+			Rarity: UNIQUE
+Obliteration
+Omen Wand
+Item Level: 78
+Quality: 20
+Sockets: R
+LevelReq: 53
+Implicits: 1
+31% increased Spell Damage
+Gain 32% of Physical Damage as Extra Chaos Damage
+Enemies you Kill have a 20% chance to Explode, dealing a quarter of their maximum Life as Chaos Damage
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+		</Item>
+		<Item id="62">
+			Rarity: UNIQUE
+The Squire
+Elegant Round Shield
+Armour: 404
+ArmourBasePercentile: 0.2673
+Evasion: 404
+EvasionBasePercentile: 0.2673
+Item Level: 85
+Quality: 20
+Sockets: W-W W
+LevelReq: 70
+Implicits: 1
+120% increased Block Recovery
+Has 3 Sockets
+All Sockets are White
++6% to Quality of Socketed Support Gems
+Socketed Support Gems can also Support Skills from your Main Hand
+119% increased Armour and Evasion
++3% Chance to Block
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+		</Item>
+		<Item id="63">
+			Rarity: UNIQUE
+Pillar of the Caged God
+Iron Staff
+Item Level: 77
+Quality: 20
+Sockets: B-R-B B B B
+LevelReq: 13
+Implicits: 1
++20% Chance to Block Attack Damage while wielding a Staff
+Warstaff
+1% increased Area of Effect per 20 Intelligence
+1% increased Attack Speed per 10 Dexterity
+16% increased Physical Weapon Damage per 10 Strength
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+		</Item>
+		<Item id="64">
+			Rarity: UNIQUE
+Duskdawn
+Maelstrom Staff
+Item Level: 83
+Quality: 20
+Sockets: B B B B B B
+LevelReq: 64
+Implicits: 1
++25% Chance to Block Attack Damage while wielding a Staff
+Warstaff
++10% Chance to Block Attack Damage while wielding a Staff
+75% increased Spell Critical Strike Chance
+Gain 18% of Elemental Damage as Extra Chaos Damage
++1% to Critical Strike Multiplier per 1% Chance to Block Attack Damage
++60% to Critical Strike Multiplier if you&apos;ve dealt a Non-Critical Strike Recently
+126% increased Spell Damage if you&apos;ve dealt a Critical Strike Recently
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+			<ModRange id="8" range="0.5"/>
+		</Item>
+		<Item id="65">
+			Rarity: UNIQUE
+The Enmity Divine
+Imperial Staff
+Item Level: 79
+Quality: 20
+Sockets: R-B-R-R R-B
+LevelReq: 66
+Implicits: 1
++25% Chance to Block Spell Damage while wielding a Staff
+Socketed Gems are supported by Level 1 Chance to Bleed
+Grants Summon Harbinger of Brutality Skill
++5% Chance to Block Attack Damage while wielding a Staff
++76% to Damage over Time Multiplier for Bleeding from Critical Strikes
+Adds 238 to 382 Physical Damage
+30% increased Critical Strike Chance
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
+		</Item>
+		<Item id="66">
+			Rarity: MAGIC
+Specialist&apos;s Granite Flask of the Ibex
+Unique ID: 2f6f7ea313b1778e2b807947eafc17017286853de4077237d6f8903a9ed93519
+Item Level: 75
+Quality: 0
+LevelReq: 49
+Implicits: 1
+{crafted}Used when Charges reach full
+30% chance to gain a Flask Charge when you deal a Critical Strike
+55% increased Armour during Effect
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+		</Item>
+		<Item id="67">
+			Rarity: MAGIC
+Measured Silver Flask of the Mockingbird
+Unique ID: a09cbc0d41858ad3c23897d20037a5e066c0382f1afeff995794c7e15a44dd66
+Item Level: 82
+Quality: 0
+LevelReq: 41
+Implicits: 1
+{crafted}Used when Charges reach full
+53% increased Charge Recovery
+25% reduced effect
+45% reduced Effect of Curses on you during Effect
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+		</Item>
+		<Item id="68">
+			Rarity: UNIQUE
+Lethal Pride
+Timeless Jewel
+Item Level: 86
+Radius: Large
+Limited to: 1
+Implicits: 0
+Commanded leadership over 11705 warriors under Kaom
+Passives in radius are Conquered by the Karui
+Historic
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+		</Item>
+		<Item id="69">
+			Rarity: UNIQUE
+Lethal Pride
+Timeless Jewel
+Item Level: 84
+Radius: Large
+Limited to: 1
+Implicits: 0
+Commanded leadership over 15910 warriors under Akoya
+Passives in radius are Conquered by the Karui
+Historic
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+		</Item>
+		<Item id="70">
+			Rarity: UNIQUE
+Lethal Pride
+Timeless Jewel
+Item Level: 84
+Radius: Large
+Limited to: 1
+Implicits: 0
+Commanded leadership over 16665 warriors under Akoya
+Passives in radius are Conquered by the Karui
+Historic
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+		</Item>
+		<ItemSet id="1" useSecondWeaponSet="false">
+			<Slot name="Boots Abyssal Socket 2" itemId="0" itemPbURL=""/>
+			<Slot name="Helmet Abyssal Socket 5" itemId="0" itemPbURL=""/>
+			<Slot name="Boots Abyssal Socket 3" itemId="0" itemPbURL=""/>
+			<Slot name="Helmet Abyssal Socket 6" itemId="0" itemPbURL=""/>
+			<Slot name="Body Armour Abyssal Socket 1" itemId="0" itemPbURL=""/>
+			<Slot name="Boots Abyssal Socket 4" itemId="0" itemPbURL=""/>
+			<Slot name="Body Armour Abyssal Socket 2" itemId="0" itemPbURL=""/>
+			<Slot name="Boots Abyssal Socket 5" itemId="0" itemPbURL=""/>
+			<Slot name="Boots Abyssal Socket 6" itemId="0" itemPbURL=""/>
+			<Slot name="Belt Abyssal Socket 1" itemId="0" itemPbURL=""/>
+			<Slot name="Flask 2" itemId="66" active="true" itemPbURL=""/>
+			<Slot name="Belt Abyssal Socket 2" itemId="0" itemPbURL=""/>
+			<Slot name="Belt Abyssal Socket 3" itemId="0" itemPbURL=""/>
+			<Slot name="Belt Abyssal Socket 4" itemId="0" itemPbURL=""/>
+			<Slot name="Body Armour Abyssal Socket 5" itemId="0" itemPbURL=""/>
+			<Slot name="Weapon 1 Swap" itemId="61" itemPbURL=""/>
+			<SocketIdURL name="Jewel 26196" itemPbURL="" nodeId="26196"/>
+			<Slot name="Weapon 1 Abyssal Socket 2" itemId="0" itemPbURL=""/>
+			<SocketIdURL name="Jewel 33631" itemPbURL="" nodeId="33631"/>
+			<Slot name="Weapon 2 Swap" itemId="62" itemPbURL=""/>
+			<Slot name="Gloves Abyssal Socket 1" itemId="0" itemPbURL=""/>
+			<Slot name="Weapon 1 Swap Abyssal Socket 6" itemId="0" itemPbURL=""/>
+			<Slot name="Body Armour Abyssal Socket 6" itemId="0" itemPbURL=""/>
+			<Slot name="Weapon 1 Abyssal Socket 1" itemId="0" itemPbURL=""/>
+			<Slot name="Weapon 1 Swap Abyssal Socket 1" itemId="0" itemPbURL=""/>
+			<Slot name="Weapon 1 Swap Abyssal Socket 3" itemId="0" itemPbURL=""/>
+			<Slot name="Body Armour Abyssal Socket 3" itemId="0" itemPbURL=""/>
+			<Slot name="Body Armour Abyssal Socket 4" itemId="0" itemPbURL=""/>
+			<Slot name="Weapon 1" itemId="27" itemPbURL=""/>
+			<Slot name="Amulet" itemId="47" itemPbURL=""/>
+			<Slot name="Helmet" itemId="12" itemPbURL=""/>
+			<Slot name="Weapon 2" itemId="0" itemPbURL=""/>
+			<Slot name="Body Armour" itemId="39" itemPbURL=""/>
+			<Slot name="Gloves" itemId="6" itemPbURL=""/>
+			<Slot name="Boots" itemId="11" itemPbURL=""/>
+			<Slot name="Ring 1" itemId="57" itemPbURL=""/>
+			<Slot name="Ring 2" itemId="4" itemPbURL=""/>
+			<Slot name="Ring 3" itemId="0" itemPbURL=""/>
+			<Slot name="Flask 5" itemId="14" active="true" itemPbURL=""/>
+			<Slot name="Graft 1" itemId="0" itemPbURL=""/>
+			<Slot name="Flask 1" itemId="15" itemPbURL=""/>
+			<Slot name="Graft 2" itemId="0" itemPbURL=""/>
+			<Slot name="Flask 3" itemId="67" active="true" itemPbURL=""/>
+			<Slot name="Flask 4" itemId="18" active="true" itemPbURL=""/>
+			<Slot name="Helmet Abyssal Socket 3" itemId="0" itemPbURL=""/>
+			<SocketIdURL name="Jewel 7960" itemPbURL="" nodeId="7960"/>
+			<SocketIdURL name="Jewel 9408" itemPbURL="" nodeId="9408"/>
+			<SocketIdURL name="Jewel 29712" itemPbURL="" nodeId="29712"/>
+			<Slot name="Weapon 1 Swap Abyssal Socket 2" itemId="0" itemPbURL=""/>
+			<Slot name="Helmet Abyssal Socket 4" itemId="0" itemPbURL=""/>
+			<Slot name="Weapon 1 Swap Abyssal Socket 4" itemId="0" itemPbURL=""/>
+			<Slot name="Boots Abyssal Socket 1" itemId="0" itemPbURL=""/>
+			<Slot name="Weapon 1 Swap Abyssal Socket 5" itemId="0" itemPbURL=""/>
+			<Slot name="Helmet Abyssal Socket 2" itemId="0" itemPbURL=""/>
+			<Slot name="Gloves Abyssal Socket 6" itemId="0" itemPbURL=""/>
+			<Slot name="Weapon 1 Abyssal Socket 3" itemId="0" itemPbURL=""/>
+			<Slot name="Helmet Abyssal Socket 1" itemId="0" itemPbURL=""/>
+			<Slot name="Weapon 1 Abyssal Socket 4" itemId="0" itemPbURL=""/>
+			<Slot name="Gloves Abyssal Socket 5" itemId="0" itemPbURL=""/>
+			<Slot name="Weapon 1 Abyssal Socket 5" itemId="0" itemPbURL=""/>
+			<Slot name="Weapon 2 Abyssal Socket 6" itemId="0" itemPbURL=""/>
+			<Slot name="Gloves Abyssal Socket 4" itemId="0" itemPbURL=""/>
+			<Slot name="Weapon 1 Abyssal Socket 6" itemId="0" itemPbURL=""/>
+			<Slot name="Weapon 2 Abyssal Socket 5" itemId="0" itemPbURL=""/>
+			<Slot name="Weapon 2 Swap Abyssal Socket 1" itemId="0" itemPbURL=""/>
+			<Slot name="Gloves Abyssal Socket 3" itemId="0" itemPbURL=""/>
+			<Slot name="Weapon 2 Swap Abyssal Socket 2" itemId="0" itemPbURL=""/>
+			<Slot name="Belt Abyssal Socket 6" itemId="0" itemPbURL=""/>
+			<Slot name="Weapon 2 Swap Abyssal Socket 3" itemId="0" itemPbURL=""/>
+			<Slot name="Weapon 2 Swap Abyssal Socket 4" itemId="0" itemPbURL=""/>
+			<Slot name="Weapon 2 Swap Abyssal Socket 5" itemId="0" itemPbURL=""/>
+			<Slot name="Weapon 2 Swap Abyssal Socket 6" itemId="0" itemPbURL=""/>
+			<Slot name="Belt Abyssal Socket 5" itemId="0" itemPbURL=""/>
+			<Slot name="Weapon 2 Abyssal Socket 1" itemId="0" itemPbURL=""/>
+			<Slot name="Belt" itemId="34" itemPbURL=""/>
+			<Slot name="Weapon 2 Abyssal Socket 2" itemId="0" itemPbURL=""/>
+			<Slot name="Weapon 2 Abyssal Socket 3" itemId="0" itemPbURL=""/>
+			<Slot name="Gloves Abyssal Socket 2" itemId="0" itemPbURL=""/>
+			<Slot name="Weapon 2 Abyssal Socket 4" itemId="0" itemPbURL=""/>
+			<SocketIdURL name="Jewel 26725" itemPbURL="" nodeId="26725"/>
+			<SocketIdURL name="Jewel 28475" itemPbURL="" nodeId="28475"/>
+		</ItemSet>
+		<TradeSearchWeights/>
+	</Items>
+	<Calcs>
+		<Input name="misc_buffMode" string="EFFECTIVE"/>
+		<Input name="skill_number" number="1"/>
+		<Section id="SkillSelect" subsection="ViewSkillDetails" collapsed="false"/>
+		<Section id="HitDamage" subsection="SkillHitDamage" collapsed="false"/>
+		<Section id="Warcries" subsection="ExertingWarcries" collapsed="false"/>
+		<Section id="Dot" subsection="SkillDamageoverTime" collapsed="false"/>
+		<Section id="Speed" subsection="AttackCastRate" collapsed="false"/>
+		<Section id="Crit" subsection="Crits" collapsed="false"/>
+		<Section id="Impale" subsection="Impale" collapsed="false"/>
+		<Section id="SkillTypeStats" subsection="SkilltypespecificStats" collapsed="false"/>
+		<Section id="HitChance" subsection="Accuracy" collapsed="false"/>
+		<Section id="Bleed" subsection="Bleed" collapsed="false"/>
+		<Section id="Poison" subsection="Poison" collapsed="false"/>
+		<Section id="Ignite" subsection="Ignite" collapsed="false"/>
+		<Section id="Decay" subsection="Decay" collapsed="false"/>
+		<Section id="LeechGain" subsection="LeechGainonHit" collapsed="false"/>
+		<Section id="EleAilments" subsection="NonDamagingAilments" collapsed="false"/>
+		<Section id="MiscEffects" subsection="OtherEffects" collapsed="false"/>
+		<Section id="Attributes" subsection="Attributes" collapsed="false"/>
+		<Section id="Life" subsection="Life" collapsed="false"/>
+		<Section id="Mana" subsection="Mana" collapsed="false"/>
+		<Section id="EnergyShield" subsection="EnergyShield" collapsed="false"/>
+		<Section id="Ward" subsection="Ward" collapsed="false"/>
+		<Section id="Resist" subsection="Resists" collapsed="false"/>
+		<Section id="Armour" subsection="Armour" collapsed="false"/>
+		<Section id="Evasion" subsection="Evasion" collapsed="false"/>
+		<Section id="DamageAvoidance" subsection="DamageAvoidance" collapsed="false"/>
+		<Section id="DamageAvoidance" subsection="Block" collapsed="false"/>
+		<Section id="DamageAvoidance" subsection="Dodge" collapsed="false"/>
+		<Section id="DamageAvoidance" subsection="SpellSuppression" collapsed="false"/>
+		<Section id="Flasks" subsection="Flasks" collapsed="false"/>
+		<Section id="Flasks" subsection="UtilityFlasks" collapsed="true"/>
+		<Section id="Flasks" subsection="LifeFlasks" collapsed="true"/>
+		<Section id="Flasks" subsection="ManaFlasks" collapsed="true"/>
+		<Section id="Flasks" subsection="Tinctures" collapsed="true"/>
+		<Section id="Rage" subsection="Rage" collapsed="true"/>
+		<Section id="Charges" subsection="Charges" collapsed="true"/>
+		<Section id="Charges" subsection="Endurance" collapsed="true"/>
+		<Section id="Charges" subsection="Frenzy" collapsed="true"/>
+		<Section id="Charges" subsection="Power" collapsed="true"/>
+		<Section id="MiscDefences" subsection="OtherDefences" collapsed="false"/>
+		<Section id="MiscDefences" subsection="Fortification" collapsed="false"/>
+		<Section id="MiscDefences" subsection="StunDuration" collapsed="false"/>
+		<Section id="MiscDefences" subsection="OtherAvoidance" collapsed="true"/>
+		<Section id="MiscDefences" subsection="OtherAilmentDefences" collapsed="true"/>
+		<Section id="DamageTaken" subsection="DamageTaken" collapsed="false"/>
+		<Section id="DamageTaken" subsection="DamagingHits" collapsed="false"/>
+		<Section id="DamageTaken" subsection="EffectiveHealthPool" collapsed="true"/>
+		<Section id="DamageTaken" subsection="MaximumHitTaken" collapsed="false"/>
+		<Section id="DamageTaken" subsection="RecoupandHitTakenOverTime" collapsed="true"/>
+		<Section id="DamageTaken" subsection="DotsandBuildDegens" collapsed="false"/>
+		<Section id="DamageTaken" subsection="EnemyDegens" collapsed="true"/>
+	</Calcs>
+	<Party append="false" ShowAdvanceTools="false" destination="All"/>
+	<Tree activeSpec="1">
+		<Spec treeVersion="3_27" classId="5" secondaryAscendClassId="nil" title="往下走" masteryEffects="{9471,48718},{53517,19002},{28284,5356},{62416,9143},{12382,34242},{35221,51147},{33823,2987},{64406,46180}" nodes="55649,20987,23027,31928,63282,46578,9361,35556,10542,34171,19884,34590,34400,39023,63422,33287,15678,16754,50197,50422,14056,18990,29353,22285,29712,26270,11730,59928,53118,39916,33823,15716,36949,36678,39761,58218,19417,62108,59494,65568,44908,51559,62017,44429,53793,9920,22702,50842,9471,32245,7444,5743,20228,52502,9408,48199,30302,37326,45486,42917,13714,65577,42760,61525,64395,2225,7960,50862,14930,49772,62363,50288,15405,65570,35221,65578,40189,32816,55485,54667,53957,30380,3644,16113,5233,5456,61871,24229,28311,62416,662,16380,43193,56029,26725,65308,33631,2219,44202,20913,37501,48282,6712,40653,28284,37884,24716,28475,58831,4977,39790,12382,33740,53884,30733,64406,64210,25531,65034,53517,38508,57222,49178,55676,2913,10635,26196,48822,46910,60472,22703,43374" ascendClassId="1">
+			<URL>
+				https://www.pathofexile.com/passive-skill-tree/AAAABgUBfdlhUftZ83y49zK18iSRiuQpLoV7TayHHoZgmG_3voIHPT5BcsQVxPY26EoucqlXDXQQZp4t0uoYz36b7IQfPWSQVY9Gm1HjakvZ8pzoZq9syWfyQa2N0iFYrsaaJP999R0UFm9PBM0WJMC8R3Zekc6xrqelNZKnCPuLCLEfGMauOlLCbPObxHA8LYmVnP2AMNi91YvSxXasDjw-8RRxFVBepW6X89AClj_8qLna3Whl_xyDXwirrKpRsZJ9vJoaOJ7NbnyT_GCMbzvlzxNxm24wXoPM0nx4DfuW-tJju_4K0Q2WbN-GwBrZfAthKYtmVL62tz7sOFivqW4EACAAKQAiACoIC6uEH75OJP_Hy4mVI7fz0BTsbnyFwjBetGT7lko60Q0=
+			</URL>
+			<Sockets>
+				<Socket itemId="25" nodeId="64583"/>
+				<Socket itemId="29" nodeId="22994"/>
+				<Socket itemId="29" nodeId="9408"/>
+				<Socket itemId="29" nodeId="36634"/>
+				<Socket itemId="29" nodeId="34483"/>
+				<Socket itemId="33" nodeId="21984"/>
+				<Socket itemId="70" nodeId="26725"/>
+				<Socket itemId="50" nodeId="54127"/>
+				<Socket itemId="51" nodeId="55190"/>
+				<Socket itemId="29" nodeId="46393"/>
+				<Socket itemId="52" nodeId="7960"/>
+				<Socket itemId="29" nodeId="26196"/>
+				<Socket itemId="51" nodeId="49080"/>
+				<Socket itemId="52" nodeId="46882"/>
+				<Socket itemId="24" nodeId="61419"/>
+				<Socket itemId="25" nodeId="13170"/>
+				<Socket itemId="24" nodeId="28475"/>
+				<Socket itemId="51" nodeId="6230"/>
+				<Socket itemId="44" nodeId="33631"/>
+				<Socket itemId="50" nodeId="44169"/>
+				<Socket itemId="29" nodeId="29712"/>
+				<Socket itemId="51" nodeId="31683"/>
+			</Sockets>
+			<Overrides>
+				<Override activeEffectImage="Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png" dn="Runegraft of Stability" icon="Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon2.png" nodeId="53517">
+					Your Lucky or Unlucky effects are instead Unexciting
+					Limited to 1 Runegraft of Stability
+				</Override>
+			</Overrides>
+		</Spec>
+		<Spec treeVersion="3_27" classId="5" secondaryAscendClassId="nil" title="往上走" masteryEffects="{25011,64381},{23547,21652},{6968,65233},{5230,22149},{28284,5356},{12125,34242},{33823,2987}" nodes="55649,39841,7444,5743,20228,23027,32816,26270,21984,36859,44184,6289,63282,65898,42917,5230,65895,48556,55190,42760,61525,63447,65899,65888,47949,19884,12125,49605,65889,65890,65891,48822,21958,1761,49772,26196,25011,13170,50288,64583,13714,15678,16113,26725,61419,16754,44967,33287,29629,37501,15631,50422,2913,48287,55485,19501,54667,33740,53957,64077,5296,30380,3644,18990,5233,29353,35556,15117,44202,60472,34171,48282,48971,61871,24229,41599,25531,65034,65893,63723,662,14936,65897,21033,43193,59928,39790,15405,33631,2219,33823,26712,64210,50570,6968,39761,28284,58218,58831,36678,19417,50862,39916,62429,53118,53884,22618,44908,34130,14930,51559,65894,4977,57222,44429,55676,23547,10635,22702,35288,4367,33310,46910,30302" ascendClassId="1">
+			<URL>
+				https://www.pathofexile.com/passive-skill-tree/AAAABgUBcNlhm6EdFBZvTwRZ84AwZp5V4I_7rJgYkfcyp6UUbr2s15anCPfXu01NrC9dwcW-tlXGBuHCbGZUYbMzcsRw_Ec1kj0-PvFoZe_rQXKvp4IHc72SfT0PxPYLYbyf2L1MLdWLg8zSxfpNFLB2rA48Si4UcXKpiuQ7Dayq7DiFe7yav0tepaJ_Y7v-CvjrApY6WFIpqLnqGJtuPC2DXwirhB9oWPrSxYobOJtRbnzjauXPj0ZL2caum-zz3c9-0nxYWq9shVI6UslnE3Hfhq2N2Xxb-ymLWK6J2BEPgh63PnZeCgFqAWcBawFgAWEBYgFjAWUBaQFmB1aFFG6Fwi9d-31hswurhB_-0Rs4FOxufFSUW_s=
+			</URL>
+			<Sockets>
+				<Socket itemId="24" nodeId="61419"/>
+				<Socket itemId="43" nodeId="21984"/>
+				<Socket itemId="29" nodeId="13170"/>
+				<Socket itemId="26" nodeId="26725"/>
+				<Socket itemId="29" nodeId="64583"/>
+			</Sockets>
+			<Overrides>
+				<Override activeEffectImage="Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png" dn="Runegraft of Stability" icon="Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon2.png" nodeId="6968">
+					Your Lucky or Unlucky effects are instead Unexciting
+					Limited to 1 Runegraft of Stability
+				</Override>
+			</Overrides>
+		</Spec>
+	</Tree>
+	<Notes>
+		
+	</Notes>
+	<Config activeConfigSet="1">
+		<ConfigSet id="1" title="Default">
+			<Input name="brandAttachedToEnemy" boolean="true"/>
+			<Input name="multiplierRage" number="80"/>
+			<Input name="conditionOnConsecratedGround" boolean="true"/>
+			<Input name="multiplierWitheredStackCount" number="15"/>
+			<Input name="buffUnholyMight" boolean="true"/>
+			<Input name="useEnduranceCharges" boolean="true"/>
+			<Input name="enemyDamageType" string="Melee"/>
+			<Input name="pantheonMajorGod" string="TheBrineKing"/>
+			<Input name="pantheonMinorGod" string="Tukohama"/>
+			<Input name="buffOnslaught" boolean="true"/>
+			<Input name="buffFortification" boolean="true"/>
+			<Input name="conditionUsingFlask" boolean="true"/>
+			<Input name="conditionEnemyShocked" boolean="true"/>
+			<Input name="conditionEnemyBlinded" boolean="true"/>
+			<Input name="conditionEnemyChilled" boolean="true"/>
+			<Input name="conditionBlockedRecently" boolean="true"/>
+			<Input name="usePowerCharges" boolean="true"/>
+			<Input name="conditionEnemyIntimidated" boolean="true"/>
+			<Input name="multiplierCastLast8Seconds" number="8"/>
+			<Input name="repeatMode" string="FINAL_DPS"/>
+			<Input name="customMods" string="30/% of Physical Damage from Hits taken as Fire Damage
++8000 armou/r"/>
+			<Input name="conditionCritRecently" boolean="true"/>
+			<Input name="bandit" string="Alira"/>
+			<Placeholder name="enemyArmour" number="61989"/>
+			<Placeholder name="sigilOfPowerStages" number="1"/>
+			<Placeholder name="enemyColdPen" number="3"/>
+			<Placeholder name="configSpectralTigerCount" number="5"/>
+			<Placeholder name="enemyPhysicalDamage" number="2241"/>
+			<Placeholder name="enemyEvasion" number="10143"/>
+			<Placeholder name="enemyChaosResist" number="30"/>
+			<Placeholder name="multiplierWitheredStackCountSelf" number="15"/>
+			<Placeholder name="enemyFireResist" number="50"/>
+			<Placeholder name="enemySpeed" number="700"/>
+			<Placeholder name="enemyColdDamage" number="2241"/>
+			<Placeholder name="multiplierHallowingFlameStacksRemovedByAlly" number="1"/>
+			<Placeholder name="enemyCritChance" number="5"/>
+			<Placeholder name="enemyLightningResist" number="50"/>
+			<Placeholder name="ScorchStacks" number="1"/>
+			<Placeholder name="enemyLevel" number="84"/>
+			<Placeholder name="enemyDamageRollRange" number="70"/>
+			<Placeholder name="enemyFireDamage" number="2241"/>
+			<Placeholder name="enemyLightningPen" number="3"/>
+			<Placeholder name="enemyCritDamage" number="30"/>
+			<Placeholder name="enemyLightningDamage" number="2241"/>
+			<Placeholder name="enemyColdResist" number="50"/>
+			<Placeholder name="enemyFirePen" number="3"/>
+			<Placeholder name="enemyChaosDamage" number="896"/>
+			<Placeholder name="multiplierEnemyHallowingFlame" number="1"/>
+			<Placeholder name="meleeDistance" number="15"/>
+			<Placeholder name="ShockStacks" number="1"/>
+			<Placeholder name="projectileDistance" number="40"/>
+		</ConfigSet>
+	</Config>
+</PathOfBuilding>
